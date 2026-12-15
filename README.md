@@ -58,6 +58,9 @@
 | L10N-简体中文 | [專案網址](https://github.com/LocalizedKorabli/Korabli-LESTA-L10N) | [專案網址](https://github.com/LocalizedKorabli/Korabli-LESTA-L10N-PublicTest) |
 | L10N-繁體中文 | **該專案** | [專案網址](https://github.com/LocalizedKorabli/Korabli-L10n-CHT-PublicTest) |
 | I18N-English | [專案網址](https://github.com/LocalizedKorabli/Korabli-LESTA-I18N) | [專案網址](https://github.com/LocalizedKorabli/Korabli-LESTA-I18N-PublicTest) |
+| I18N-日本語 | [專案網址](https://github.com/LocalizedKorabli/Korabli-I18n-JA) | [專案網址](https://github.com/LocalizedKorabli/Korabli-I18n-JA-PT) |
+| I18N-Deutsch | [專案網址](https://github.com/LocalizedKorabli/Korabli-I18n-DE) | [專案網址](https://github.com/LocalizedKorabli/Korabli-I18n-DE-PT) |
+| I18N-Español | [專案網址](https://github.com/LocalizedKorabli/Korabli-I18n-ES) | [專案網址](https://github.com/LocalizedKorabli/Korabli-I18n-ES-PT) |
 
 ## 相關連結
 
