@@ -5183,6 +5183,9 @@ msgstr "機庫外板"
 msgid "IDS_AC_DUAL_SSC_ST_INCLIN"
 msgstr "斜面"
 
+msgid "IDS_AC_DUAL_SSC_ST_SIDE"
+msgstr "艙壁"
+
 msgid "IDS_AC_DUAL_SSC_ST_TRANS"
 msgstr "橫向圍板"
 
@@ -5212,6 +5215,12 @@ msgstr "機庫外板"
 
 msgid "IDS_AC_SSC_INCLIN"
 msgstr "斜面"
+
+msgid "IDS_AC_SSC_SGBARBETTE"
+msgstr "副炮塔座裝甲"
+
+msgid "IDS_AC_SSC_SGTOP"
+msgstr "副炮塔座裝甲"
 
 msgid "IDS_ADD"
 msgstr "新增"
@@ -5709,6 +5718,12 @@ msgstr "空襲"
 msgid "IDS_AIR_SUPPORT_CALL_FIGHTER"
 msgstr "等待您的攔截機就位"
 
+msgid "IDS_AIR_SUPPORT_CALL_PATROL_DIVE"
+msgstr "等待您的哨戒轟炸機就位"
+
+msgid "IDS_AIR_SUPPORT_CALL_PATROL_FIGHTER"
+msgstr "等待您的哨戒攻擊機就位"
+
 msgid "IDS_AIR_SUPPORT_CALL_SCOUT"
 msgstr "等待您的校射偵察機就位"
 
@@ -5718,6 +5733,9 @@ msgstr "等待您的煙幕施放機就位"
 msgid "IDS_AIR_SUPPORT_CALL_SPY"
 msgstr "等待您的情報偵察機就位"
 
+msgid "IDS_AIR_SUPPORT_FIGHTERS_AVAILABLE"
+msgstr "可使用攔截機"
+
 msgid "IDS_AIR_SUPPORT_HE_AVAILABLE"
 msgstr "可使用 HE 炸彈空襲"
 
@@ -5726,6 +5744,12 @@ msgstr "可用的攻擊分隊"
 
 msgid "IDS_AIR_SUPPORT_INFO_PANEL_CHARGE_TIME"
 msgstr "裝填時間"
+
+msgid "IDS_AIR_SUPPORT_PATROL_BOMBERS_AVAILABLE"
+msgstr "可使用哨戒轟炸機"
+
+msgid "IDS_AIR_SUPPORT_PATROL_FIGHTERS_AVAILABLE"
+msgstr "可使用哨戒攻擊機"
 
 msgid "IDS_AIR_SUPPORT_SCOUT_AVAILABLE"
 msgstr "可使用伴航校射偵察機"
@@ -6179,8 +6203,26 @@ msgstr "寒冰魚雷"
 msgid "IDS_AMMUNITION"
 msgstr "彈藥"
 
-msgid "IDS_AMMUNITION_AIR_SUPPORT"
+msgid "IDS_AMMUNITION_AIR_SUPPORT_DAMAGE"
 msgstr "空襲"
+
+msgid "IDS_AMMUNITION_AIR_SUPPORT_FIGHTER"
+msgstr "支援中隊"
+
+msgid "IDS_AMMUNITION_AIR_SUPPORT_PATROL_DIVE"
+msgstr "哨戒中隊"
+
+msgid "IDS_AMMUNITION_AIR_SUPPORT_PATROL_FIGHTER"
+msgstr "哨戒中隊"
+
+msgid "IDS_AMMUNITION_AIR_SUPPORT_SCOUT"
+msgstr "支援中隊"
+
+msgid "IDS_AMMUNITION_AIR_SUPPORT_SMOKE"
+msgstr "支援中隊"
+
+msgid "IDS_AMMUNITION_AIR_SUPPORT_SPY"
+msgstr "支援中隊"
 
 msgid "IDS_AMMUNITION_AND_CONSUMABLES"
 msgstr "彈藥 & 消耗品"
@@ -7065,6 +7107,9 @@ msgstr "非對稱戰鬥 — 制海權"
 
 msgid "IDS_ASYMM_COOP_SPECIAL"
 msgstr "非對稱戰鬥"
+
+msgid "IDS_AS_HERANGE_BONUS_CHANGED"
+msgstr "高爆炸彈空襲距離已延伸"
 
 msgid "IDS_ATBA_EFFICIENCY_HIGH"
 msgstr "副炮效率較高"
@@ -8825,21 +8870,6 @@ msgstr "戰鬥結果"
 msgid "IDS_BATTLE_RESULTS_NOTIFICATION_TEXT_FOR_SPECTATORS"
 msgstr "您作為觀察者參與的戰鬥之結果。"
 
-msgid "IDS_BATTLE_RESULT_BLOCK_HEADER_HW2020"
-msgstr "您的得分"
-
-msgid "IDS_BATTLE_RESULT_DESCRIPTION_HW2020"
-msgstr "您的戰鬥已經結束。您可以前往港口並直接加入下一場戰鬥。當前所選艦艇將會被解鎖。"
-
-msgid "IDS_BATTLE_RESULT_HW2020_HEADER_BAD"
-msgstr "再接再厲！"
-
-msgid "IDS_BATTLE_RESULT_HW2020_HEADER_MATCH"
-msgstr "您成功了！"
-
-msgid "IDS_BATTLE_RESULT_HW2020_HEADER_PORTAL"
-msgstr "您成功了！"
-
 msgid "IDS_BATTLE_ROYALE"
 msgstr "殘酷戰鬥"
 
@@ -8899,6 +8929,9 @@ msgstr "炸彈高爆傷害數"
 
 msgid "IDS_BATTLE_STATS_AIRPLANES_MAIN_SQUAD"
 msgstr "飛機"
+
+msgid "IDS_BATTLE_STATS_AIRPLANES_PATROL_AIRSUP"
+msgstr "哨戒飛機"
 
 msgid "IDS_BATTLE_STATS_AIRPLANES_TORPEDOES_HITS"
 msgstr "魚雷命中數"
@@ -9719,18 +9752,6 @@ msgstr "攻擊時間"
 msgid "IDS_BATTLE_TASK_TEXT_HEADER_OP_02_02_MAIN_TASK_PART_2"
 msgstr "防衛機場"
 
-msgid "IDS_BATTLE_TASK_TEXT_HEADER_PORTAL"
-msgstr "傳送門開啟於："
-
-msgid "IDS_BATTLE_TASK_TEXT_HEADER_PORTAL_ON"
-msgstr "傳送門已開啟"
-
-msgid "IDS_BATTLE_TASK_TEXT_HEADER_PREPARE_TO_ARENA"
-msgstr "準備好被轉移至八角之域！"
-
-msgid "IDS_BATTLE_TASK_TEXT_HEADER_PREPARE_TO_ARENA_SPECTATOR"
-msgstr "存活艦艇將被轉移至八角之域"
-
 msgid "IDS_BATTLE_TASK_TEXT_HEADER_WAY01_START"
 msgstr "Alpha 船團抵達"
 
@@ -10210,6 +10231,171 @@ msgstr "燃料"
 msgid "IDS_BETA_MISSILE_HEIGHT_INDICATOR"
 msgstr "高度"
 
+msgid "IDS_BETTING_BATTLES_LEFT_COLON"
+msgstr "本次嘗試剩餘戰鬥數："
+
+msgid "IDS_BETTING_BATTLES_PER_TRY_COLON"
+msgstr "每次嘗試的戰鬥數：%(_amount)s"
+
+msgid "IDS_BETTING_BUTTON_ACTIVATE"
+msgstr "接受挑戰"
+
+msgid "IDS_BETTING_BUTTON_ACTIVATE_WARNING_MAX_BET_LIMIT"
+msgstr "您接受的挑戰數量已達上限。"
+
+msgid "IDS_BETTING_BUTTON_ACTIVATE_WARNING_SAME_BET"
+msgstr "您不能接受相同的挑戰。"
+
+msgid "IDS_BETTING_BUTTON_PURCHASE"
+msgstr "購買"
+
+msgid "IDS_BETTING_BUTTON_PURCHASE_DEFICIT"
+msgstr "缺少"
+
+msgid "IDS_BETTING_COMMON_TITLE"
+msgstr "挑戰"
+
+msgid "IDS_BETTING_CONDITIONS_TOOLTIP_DESCRIPTION"
+msgstr "在戰鬥任務畫面接受挑戰，達成條件即可獲得獎勵。"
+
+msgid "IDS_BETTING_CONDITIONS_TOOLTIP_HEADER"
+msgstr "使用方法"
+
+msgid "IDS_BETTING_DEACTIVATE_DESCRIPTION"
+msgstr ""
+"結束已開始的挑戰後，其進度也將遺失。\n"
+"要結束挑戰嗎？"
+
+msgid "IDS_BETTING_DESCRIPTION_TEXT"
+msgstr ""
+"滿足挑戰條件後，您將獲得指定獎勵。\n"
+"已接受的挑戰將被自動移除。"
+
+msgid "IDS_BETTING_DESCRIPTION_TITLE"
+msgstr "接受挑戰"
+
+msgid "IDS_BETTING_EMPTY_SLOT_FOR_TASK"
+msgstr "沒有已接受的挑戰"
+
+msgid "IDS_BETTING_IN_STOCK"
+msgstr "持有：%(_amount)s"
+
+msgid "IDS_BETTING_ITEM_TOOLTIP_MOUSE_INSTRUCTION"
+msgstr "挑戰條件"
+
+msgid "IDS_BETTING_POSTBATTLE_NOT_APPLICABLE"
+msgstr "無法使用所選艦艇在此戰鬥類型中完成"
+
+msgid "IDS_BETTING_POSTBATTLE_NOT_APPLICABLE_BATTLE_TYPE"
+msgstr "無法在此戰鬥類型中完成"
+
+msgid "IDS_BETTING_POSTBATTLE_NOT_APPLICABLE_SHIP"
+msgstr "無法使用所選艦艇完成"
+
+msgid "IDS_BETTING_RARITY_COMMON"
+msgstr "普通"
+
+msgid "IDS_BETTING_RARITY_COMMON_TITLE_FULL"
+msgstr "普通挑戰"
+
+msgid "IDS_BETTING_RARITY_ELITE"
+msgstr "精英"
+
+msgid "IDS_BETTING_RARITY_ELITE_TITLE_FULL"
+msgstr "精英挑戰"
+
+msgid "IDS_BETTING_RARITY_LEGENDARY"
+msgstr "傳奇"
+
+msgid "IDS_BETTING_RARITY_LEGENDARY_TITLE_FULL"
+msgstr "傳奇挑戰"
+
+msgid "IDS_BETTING_RARITY_RARE"
+msgstr "稀有"
+
+msgid "IDS_BETTING_RARITY_RARE_TITLE_FULL"
+msgstr "稀有挑戰"
+
+msgid "IDS_BETTING_RARITY_UNCOMMON"
+msgstr "特殊"
+
+msgid "IDS_BETTING_RARITY_UNCOMMON_TITLE_FULL"
+msgstr "特殊挑戰"
+
+msgid "IDS_BETTING_REWARDS_LIST_TITLE"
+msgstr "達成獎勵"
+
+msgid "IDS_BETTING_REWARDS_TOOLTIP_HEADER"
+msgstr "挑戰達成獎勵"
+
+msgid "IDS_BETTING_RULES_BUTTON"
+msgstr "規則"
+
+msgid "IDS_BETTING_SKIP_DESCRIPTION"
+msgstr ""
+"您目前的挑戰進度將被重置。\n"
+"要結束這次嘗試嗎？"
+
+msgid "IDS_BETTING_TASK_EXPLAIN_TOOLTIP"
+msgstr "選擇您想接受的挑戰。挑戰的稀有度、完成條件和獎勵構成各不相同。您可以同時接受多個挑戰。"
+
+msgid "IDS_BETTING_TASK_IN_PROGRESS"
+msgstr "進行中"
+
+msgid "IDS_BETTING_TRIES"
+msgstr "嘗試次數：%(_amount)s"
+
+msgid "IDS_BETTING_TRIES_BUTTON_PAUSE"
+msgstr "暫停"
+
+msgid "IDS_BETTING_TRIES_BUTTON_RESUME"
+msgstr "恢復"
+
+msgid "IDS_BETTING_TRIES_BUTTON_SKIP"
+msgstr "結束嘗試"
+
+msgid "IDS_BETTING_TRIES_LEFT_COLON"
+msgstr "嘗試數："
+
+msgid "IDS_BETTING_TRIES_STATUS_PAUSE"
+msgstr "已暫停"
+
+msgid "IDS_BETTING_TRIES_STATUS_UNAVAILABLE"
+msgstr "無法在此戰鬥中完成"
+
+msgid "IDS_BETTING_TRY_FINISHED"
+msgstr "嘗試已完成"
+
+msgid "IDS_BETTING_TYPE_PCOJ001_WINSTREAK_COMMON"
+msgstr "勝利 I"
+
+msgid "IDS_BETTING_TYPE_PCOJ002_WINSTREAK_COMMON2"
+msgstr "勝利 II"
+
+msgid "IDS_BETTING_TYPE_PCOJ003_SHIPSDESTROYED_COMMON"
+msgstr "擊毀 I"
+
+msgid "IDS_BETTING_TYPE_PCOJ004_SHIPSDESTROYED_COMMON2"
+msgstr "擊毀 II"
+
+msgid "IDS_BETTING_TYPE_PCOJ005_BASEXP_UNCOMMON"
+msgstr "基本經驗 I"
+
+msgid "IDS_BETTING_TYPE_PCOJ006_BASEXP_UNCOMMON2"
+msgstr "基本經驗 II"
+
+msgid "IDS_BETTING_TYPE_PCOJ007_ACHIEVEMENTS_UNCOMMON"
+msgstr "成就 I"
+
+msgid "IDS_BETTING_TYPE_PCOJ008_ACHIEVEMENTS_UNCOMMON2"
+msgstr "成就 II"
+
+msgid "IDS_BETTING_TYPE_PCOJ009_TEAMPOSITION_RARE"
+msgstr "排名 I"
+
+msgid "IDS_BETTING_TYPE_PCOJ010_TEAMPOSITION_RARE2"
+msgstr "排名 II"
+
 msgid "IDS_BIP_SESSION_PREMIUM_EVENT_START"
 msgstr "加值階段開始"
 
@@ -10243,10 +10429,16 @@ msgstr "轟炸機"
 msgid "IDS_BOMBER_AIRSUP"
 msgstr "空襲：轟炸機"
 
+msgid "IDS_BOMBER_PATROL_AIRSUP"
+msgstr "哨戒轟炸機"
+
 msgid "IDS_BOMBS"
 msgstr "炸彈"
 
 msgid "IDS_BOMBS_AIRSUP"
+msgstr "炸彈"
+
+msgid "IDS_BOMBS_PATROL_AIRSUP"
 msgstr "炸彈"
 
 msgid "IDS_BOMBS_RELEASED"
@@ -10781,6 +10973,9 @@ msgstr "結束於 %(date)s"
 msgid "IDS_CAMPAIGN"
 msgstr "戰役"
 
+msgid "IDS_CAMPAIGNS_TASKS"
+msgstr "戰役"
+
 msgid "IDS_CAMPAIGNS_TITLE"
 msgstr "戰役"
 
@@ -11174,6 +11369,9 @@ msgstr "飛機的命中次數與造成的傷害"
 msgid "IDS_CAUSED_AIRPLANES_HINT_AIRSUP"
 msgstr "炸彈的命中次數與造成的傷害"
 
+msgid "IDS_CAUSED_AIRPLANES_HINT_PATROL_AIRSUP"
+msgstr "哨戒中隊投彈命中次數與造成的傷害"
+
 msgid "IDS_CAUSED_AMMO_AP_HINT"
 msgstr "AP 彈的命中次數與造成的傷害"
 
@@ -11205,6 +11403,9 @@ msgid "IDS_CAUSED_BOMBS_AIRSUP_HINT"
 msgstr "炸彈的命中次數與造成的傷害"
 
 msgid "IDS_CAUSED_BOMBS_HINT"
+msgstr "炸彈的命中次數與造成的傷害"
+
+msgid "IDS_CAUSED_BOMBS_PATROL_AIRSUP_HINT"
 msgstr "炸彈的命中次數與造成的傷害"
 
 msgid "IDS_CAUSED_BOMBS_RELEASED_HINT"
@@ -11283,6 +11484,9 @@ msgid "IDS_CAUSED_ROCKETS_AIRSUP_HINT"
 msgstr "火箭的命中次數與造成的傷害"
 
 msgid "IDS_CAUSED_ROCKETS_HINT"
+msgstr "火箭的命中次數與造成的傷害"
+
+msgid "IDS_CAUSED_ROCKETS_PATROL_AIRSUP_HINT"
 msgstr "火箭的命中次數與造成的傷害"
 
 msgid "IDS_CAUSED_ROCKETS_RELEASED_HINT"
@@ -12463,9 +12667,6 @@ msgstr "隊伍戰鬥"
 
 msgid "IDS_CMD_GAME_MENU_HOTKEY"
 msgstr "按下 Esc 來打開主選單"
-
-msgid "IDS_CMD_HIDE_OR_SHOW_BATTLE_RESULTS_HW2020"
-msgstr "隱藏/顯示"
 
 msgid "IDS_CMD_QUICK_AYE_AYE_MESSAGE"
 msgstr "照辦！"
@@ -14570,7 +14771,7 @@ msgid "IDS_CONSUME_FIGHTER"
 msgstr "戰鬥機"
 
 msgid "IDS_CONSUME_FIGHTERS"
-msgstr "戰鬥機"
+msgstr "戰鬥機和攔截機"
 
 msgid "IDS_CONSUME_SCOUT"
 msgstr "校射偵察機"
@@ -22137,31 +22338,28 @@ msgid "IDS_CURRENCY_EVENTUM_2_STATUS"
 msgstr "「魔法新年」活動暫時性資源。27.2 版本發布後，代幣將被清空且不予補償。"
 
 msgid "IDS_CURRENCY_EVENTUM_3"
-msgstr "賽博代幣"
+msgstr "歐洲代幣"
 
 msgid "IDS_CURRENCY_EVENTUM_3_GET_DESCRIPTION"
-msgstr "在 26.11 版本的有限時間內從軍械庫的組合包中獲得。"
+msgstr "透過完成戰鬥任務，以及從軍械庫的組合包中獲得。"
 
 msgid "IDS_CURRENCY_EVENTUM_3_SPEND_DESCRIPTION"
-msgstr ""
-"用於在 26.11 版本期間的有限時間內購買連續組合包鏈（其中包含「賽博寶匣」加值貨櫃和附帶永久迷彩「基捷日城」的 X "
-"階主力艦賽博光榮）、指揮官賽博斯拉夫和米洛斯拉娃，以及其他物品。"
+msgstr "用於兌換軍械庫內的各類資源。"
 
 msgid "IDS_CURRENCY_EVENTUM_3_STATUS"
-msgstr "「賽博斯拉夫」活動的暫時性資源。隨版本 26.12 更新，代幣將被清空且不予補償。"
+msgstr "暫時性資源"
 
 msgid "IDS_CURRENCY_EVENTUM_4"
-msgstr "古羅斯代幣"
+msgstr "紅色信封"
 
 msgid "IDS_CURRENCY_EVENTUM_4_GET_DESCRIPTION"
-msgstr "透過在 26.10 版本結束前完成限時戰鬥任務獲取，以及從軍械庫組合包中獲取。"
+msgstr " "
 
 msgid "IDS_CURRENCY_EVENTUM_4_SPEND_DESCRIPTION"
-msgstr ""
-"用於在 26.10 版本活動期間兌換：包含 VIII 階新巡洋艦奧爾嘉女大公及其永久迷彩「大公親征」和紀念旗幟的禮包、「盒子」貨櫃，以及其他物品。"
+msgstr " "
 
 msgid "IDS_CURRENCY_EVENTUM_4_STATUS"
-msgstr "暫時性資源。26.11 版本釋出後，代幣將被清空且不予補償。"
+msgstr "暫時性資源。27.4 版本發布後，代幣將被清空且不予補償。"
 
 msgid "IDS_CURRENCY_EVENTUM_5"
 msgstr "地圖碎片"
@@ -22408,9 +22606,6 @@ msgstr "購買艦艇訂單"
 
 msgid "IDS_CURRENCY_SHIPCOIN_SPEND_DESCRIPTION"
 msgstr "可用於在科技樹頁面中獲得任何階級的可研發艦艇。"
-
-msgid "IDS_CURRENCY_SHIPCOMPONENT"
-msgstr "藍圖 | %(_shipName)s"
 
 msgid "IDS_CURRENCY_SHIPCOMPONENT_GET_DESCRIPTION"
 msgstr "透過參加活動獲得，或使用維修材料兌換。"
@@ -23058,11 +23253,20 @@ msgstr "米寧與波扎爾斯基"
 msgid "IDS_DECAL_PCED055_NAME"
 msgstr "珍稀的紅腹灰雀"
 
+msgid "IDS_DECAL_PCED056_NAME"
+msgstr "火羊年"
+
+msgid "IDS_DECAL_PCED057_NAME"
+msgstr "斯圖爾湖怪物"
+
 msgid "IDS_DECAL_PCED058_NAME"
 msgstr "犯罪現場"
 
 msgid "IDS_DECAL_PCED059_NAME"
 msgstr "正義之手"
+
+msgid "IDS_DECAL_PCED060_NAME"
+msgstr "巨魔"
 
 msgid "IDS_DECAL_PCED065_NAME"
 msgstr "紅腹灰雀"
@@ -24054,15 +24258,6 @@ msgstr "暫時不可用"
 msgid "IDS_DIGEST_CARD_MOCK_SUBHEADER"
 msgstr "請稍後再試"
 
-msgid "IDS_DIPLOMACY_ACCEPT_INVITE"
-msgstr "加入分艦隊"
-
-msgid "IDS_DIPLOMACY_CANCEL_INVITE"
-msgstr "撤回"
-
-msgid "IDS_DIPLOMACY_DECLINE_INVITE"
-msgstr "拒絕"
-
 msgid "IDS_DIPLOMACY_FEEDBACK_REJECTED_MESSAGE_1"
 msgstr "等待對方回覆您的訊息"
 
@@ -24102,20 +24297,8 @@ msgstr "玩家拒絕了您的請求"
 msgid "IDS_DIPLOMACY_FEEDBACK_REJECTED_MESSAGE_9"
 msgstr "您是分艦隊中的唯一玩家"
 
-msgid "IDS_DIPLOMACY_INVITE"
-msgstr "邀請加入分艦隊"
-
-msgid "IDS_DIPLOMACY_LEAVE"
-msgstr "離開分艦隊"
-
-msgid "IDS_DIPLOMACY_LOG_AWAIT_ANSWER"
-msgstr "等待 %(playerName)s 的回覆。"
-
 msgid "IDS_DIPLOMACY_LOG_INVITE_ACCEPTED"
 msgstr "已加入分艦隊"
-
-msgid "IDS_DIPLOMACY_LOG_REQUEST_AWAITS"
-msgstr "%(playerName)s 邀請您加入分艦隊。"
 
 msgid "IDS_DIPLOMACY_LOG_TEAM_MEMBER_QUIT"
 msgstr "已離開分艦隊"
@@ -24374,16 +24557,22 @@ msgstr "港口"
 
 msgid "IDS_DOCK_AMMO_DESCRIPTION_AIRSUPPORT_DEPTHCHARGE"
 msgstr ""
-"<p>用深水炸彈對標記區域進行空中轟炸。</p><p class=\"p_spacing\"> "
-"</p><p>深水炸彈將在水中停留一段時間，於潛艦或其他目標附近引爆。有機率癱瘓配件，引發火災、進水。較容易癱瘓敵方潛艦的聲納。可拆毀魚雷與水雷，並對水面艦艇造成輕微傷害。</p>"
+"<p>對標記區域進行深水炸彈轟炸。</p><p class=\"p_spacing\"> "
+"</p><p>深水炸彈會停留在水中，在潛艦或其他目標附近引爆。可對敵艦造成傷害，拆毀魚雷與水雷。有機率癱瘓聲納和其他配件。</p>"
 
 msgid "IDS_DOCK_AMMO_DESCRIPTION_AIRSUPPORT_DEPTHCHARGE_AUTO"
 msgstr ""
 "<p>若潛艦暴露位置，將自動對潛在的潛艦位置空投深水炸彈。</p><p class=\"p_spacing\"> "
 "</p><p>深水炸彈將在水中停留一段時間，於潛艦或其他目標附近引爆。有機率癱瘓配件，引發火災、進水。較容易癱瘓敵方潛艦的聲納。可拆毀魚雷與水雷，並對水面艦艇造成輕微傷害。</p>"
 
+msgid "IDS_DOCK_AMMO_DESCRIPTION_AIRSUPPORT_DIVE_PATROL_DIVE_HE"
+msgstr "<p>自動攻擊指定區域內的敵艦，投下一組高爆炸彈。</p><p class=\"p_spacing\"> </p><p>無法偵察敵艦。</p>"
+
 msgid "IDS_DOCK_AMMO_DESCRIPTION_AIRSUPPORT_FIGHTER_FIGHTER"
-msgstr "自動攻擊指定區域內的敵機。"
+msgstr "<p>自動攻擊指定區域內的敵機。</p><p class=\"p_spacing\"> </p><p>無法偵察敵艦。</p>"
+
+msgid "IDS_DOCK_AMMO_DESCRIPTION_AIRSUPPORT_FIGHTER_PATROL_FIGHTER_HE"
+msgstr "<p>自動攻擊指定區域內的敵艦，發射一組高爆火箭彈。</p><p class=\"p_spacing\"> </p><p>無法偵察敵艦。</p>"
 
 msgid "IDS_DOCK_AMMO_DESCRIPTION_AIRSUPPORT_HE"
 msgstr ""
@@ -24731,8 +24920,14 @@ msgstr ""
 msgid "IDS_DOCK_AMMO_TITLE_AIRSUPPORT_DEPTHCHARGE"
 msgstr "深水炸彈"
 
+msgid "IDS_DOCK_AMMO_TITLE_AIRSUPPORT_DIVE_PATROL_DIVE_HE"
+msgstr "哨戒轟炸機（HE）"
+
 msgid "IDS_DOCK_AMMO_TITLE_AIRSUPPORT_FIGHTER_FIGHTER"
 msgstr "攔截機"
+
+msgid "IDS_DOCK_AMMO_TITLE_AIRSUPPORT_FIGHTER_PATROL_FIGHTER_HE"
+msgstr "哨戒攻擊機（HE）"
 
 msgid "IDS_DOCK_AMMO_TITLE_AIRSUPPORT_HE"
 msgstr "高爆炸彈（HE）"
@@ -24963,7 +25158,7 @@ msgid "IDS_DOCK_BANNER_CASUAL_CVC"
 msgstr "海軍大戰"
 
 msgid "IDS_DOCK_BANNER_DIGEST"
-msgstr "歡迎回來！"
+msgstr "摘要"
 
 msgid "IDS_DOCK_BANNER_KEY_TARGET"
 msgstr "「賞金」"
@@ -31952,8 +32147,41 @@ msgstr "精英指揮官經驗可以分配給其他指揮官，或轉換成自由
 msgid "IDS_EMAIL"
 msgstr "電子郵件地址："
 
+msgid "IDS_EMOJIPACK_SET_TITLE"
+msgstr "表情貼圖內容："
+
+msgid "IDS_EMOJIPACK_SUBTYPE"
+msgstr "表情貼圖"
+
+msgid "IDS_EMOJIS_ALL_UNSELECT"
+msgstr "重設"
+
 msgid "IDS_EMOJI_COMPLAIN"
 msgstr "回報"
+
+msgid "IDS_EMOJI_EXIT_WITHOUT_SAVING"
+msgstr "不儲存變更並繼續嗎？"
+
+msgid "IDS_EMOJI_PACK_SELECT"
+msgstr "加入最愛"
+
+msgid "IDS_EMOJI_PCOP001_DESCRIPTION"
+msgstr "適用於任何戰鬥情況的通用表情貼圖。"
+
+msgid "IDS_EMOJI_PCOP001_NAME"
+msgstr "標準"
+
+msgid "IDS_EMOJI_PCOP002_DESCRIPTION"
+msgstr "以慶祝農曆新年為主題的表情貼圖。"
+
+msgid "IDS_EMOJI_PCOP002_NAME"
+msgstr "農曆新年"
+
+msgid "IDS_EMOJI_PCOP003_DESCRIPTION"
+msgstr "一套受節日氛圍啟發的標準表情貼圖。"
+
+msgid "IDS_EMOJI_PCOP003_NAME"
+msgstr "新年"
 
 msgid "IDS_EMOJI_REACTIONS"
 msgstr "表情"
@@ -31961,44 +32189,161 @@ msgstr "表情"
 msgid "IDS_EMOJI_REPLAY_PLAYING"
 msgstr "您無法在重播中傳送表情回應"
 
+msgid "IDS_EMOJI_SELECTOR_INFOTIP_ITEM"
+msgstr "表情回應"
+
+msgid "IDS_EMOJI_SELECTOR_INFOTIP_ITEM_TOOLTIP_DESCRIPTION"
+msgstr "您可以在戰鬥中發送給其他玩家的所有表情回應。"
+
+msgid "IDS_EMOJI_SELECTOR_INFOTIP_ITEM_TOOLTIP_HEADER"
+msgstr "表情回應"
+
+msgid "IDS_EMOJI_SELECTOR_INFOTIP_ITEM_TOOLTIP_MOUSE_INSTRUCTION"
+msgstr "前往「表情回應」畫面"
+
 msgid "IDS_EMOJI_TIMEOUT"
 msgstr "已經超出表情回應的可送出時間"
+
+msgid "IDS_EMOJI_TOOLTIP_CATEGORY"
+msgstr "表情回應"
+
+msgid "IDS_EMOJI_TOOLTIP_DEFAULT_SELECT_STATUS"
+msgstr "在預設表情包中"
 
 msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP001_AFK"
 msgstr "不在位置上/暫離"
 
 msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP001_ANCHOR"
-msgstr " "
+msgstr "船錨"
 
 msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP001_CLOWN"
-msgstr " "
+msgstr "小丑"
 
 msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP001_CRAYFISH"
-msgstr " "
+msgstr "龍蝦"
 
 msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP001_FIRE"
-msgstr " "
+msgstr "火焰"
 
 msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP001_FISHBONE"
-msgstr " "
+msgstr "魚骨"
 
 msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP001_FLAG"
 msgstr "缺乏運動精神的行為"
 
 msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP001_HANDSHAKE"
-msgstr " "
+msgstr "握手"
 
 msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP001_LIFEBUOY"
-msgstr " "
+msgstr "救生圈"
 
 msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP001_LIKE"
-msgstr " "
+msgstr "按讚"
 
 msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP001_RESPECT"
-msgstr " "
+msgstr "致敬"
 
 msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP001_TOXIC"
 msgstr "言語侮辱"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP002_DOG"
+msgstr "狗"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP002_DRAGON"
+msgstr "龍"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP002_GOAT"
+msgstr "羊"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP002_HORSE"
+msgstr "馬"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP002_MONKEY"
+msgstr "猴"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP002_OX"
+msgstr "牛"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP002_PIG"
+msgstr "豬"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP002_RABBIT"
+msgstr "兔"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP002_RAT"
+msgstr "鼠"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP002_ROOSTER"
+msgstr "雞"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP002_SNAKE"
+msgstr "蛇"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP002_TIGER"
+msgstr "虎"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP003_AFK"
+msgstr "掛機/暫離"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP003_ANCHOR"
+msgstr "船錨"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP003_CLOWN"
+msgstr "小丑"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP003_CRAYFISH"
+msgstr "龍蝦"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP003_FIRE"
+msgstr "火焰"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP003_FISHBONE"
+msgstr "魚骨"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP003_FLAG"
+msgstr "惡意干擾行為"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP003_HANDSHAKE"
+msgstr "握手"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP003_LIFEBUOY"
+msgstr "救生圈"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP003_LIKE"
+msgstr "按讚"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP003_RESPECT"
+msgstr "致敬"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP003_TOXIC"
+msgstr "言語侮辱"
+
+msgid "IDS_EMOJI_TOOLTIP_PACK_SELECT"
+msgstr "此表情貼圖包中的所有表情回應都已加入收藏。"
+
+msgid "IDS_EMOJI_TOOLTIP_SELECT"
+msgstr "新增到最愛"
+
+msgid "IDS_EMOJI_TOOLTIP_SELECTED_STATUS"
+msgstr "已新增"
+
+msgid "IDS_EMOJI_TOOLTIP_SELECT_PACK"
+msgstr "將最愛中的所有表情替換為此表情包中的表情"
+
+msgid "IDS_EMOJI_TOOLTIP_SELECT_RANDOM"
+msgstr "隨機挑選一組表情組成表情包"
+
+msgid "IDS_EMOJI_TOOLTIP_SELECT_WHEN_LIMIT"
+msgstr "您新增的表情數量已達上限"
+
+msgid "IDS_EMOJI_TOOLTIP_UNSELECT"
+msgstr "從最愛中移除"
+
+msgid "IDS_EMOJI_TOOLTIP_UNSELECT_ALL"
+msgstr "重設目前的表情包"
+
+msgid "IDS_EMOJI_TOOLTIP_UNSELECT_LOCK"
+msgstr "表情包必須至少包含一個表情回應。"
 
 msgid "IDS_EMPTY_LOGIN"
 msgstr "請使用您的電子郵件地址來登入。"
@@ -33411,9 +33756,6 @@ msgstr "您的隊伍獲勝的獎勵"
 
 msgid "IDS_EVENT_PAST_PERIOD_WINNERS"
 msgstr "前一天的獲勝者"
-
-msgid "IDS_EVENT_PORTAL_TEAM"
-msgstr "隊伍："
 
 msgid "IDS_EVENT_PROMO_CHOICE_CANCEL"
 msgstr "略過"
@@ -35355,7 +35697,7 @@ msgid "IDS_FIGHTER"
 msgstr "對艦攻擊機"
 
 msgid "IDS_FIGHTER_AIRSUP"
-msgstr "空襲：戰鬥機"
+msgstr "航空編隊：攔截機"
 
 msgid "IDS_FIGHTER_ALT"
 msgstr "戰術對艦攻擊機"
@@ -35365,6 +35707,9 @@ msgstr "對艦攻擊機（穿甲）"
 
 msgid "IDS_FIGHTER_HE"
 msgstr "對艦攻擊機（高爆）"
+
+msgid "IDS_FIGHTER_PATROL_AIRSUP"
+msgstr "哨戒攻擊機"
 
 msgid "IDS_FILL"
 msgstr "填滿"
@@ -36658,6 +37003,12 @@ msgstr "Glühschwanz"
 
 msgid "IDS_GMAPDAMAGE_COEFF_CHANGED"
 msgstr "主炮組 AP 彈傷害提升"
+
+msgid "IDS_GMDAMAGE_COEFF_CHANGED"
+msgstr "主炮砲彈傷害提升"
+
+msgid "IDS_GMDRUM_SHOT_DELAY_CHANGED"
+msgstr "連發射擊的裝填時間和連發間隔已縮短"
 
 msgid "IDS_GMIDEAL_RADIUS_CHANGED"
 msgstr "主炮砲彈最大偏差度已縮小"
@@ -38369,6 +38720,21 @@ msgstr "漢克 貝利"
 msgid "IDS_HANNOVER_CAP"
 msgstr "Walter Wittenberg"
 
+msgid "IDS_HARALD_LEGEND"
+msgstr "哈拉爾·哈德拉達"
+
+msgid "IDS_HARALD_LEGEND_DESC"
+msgstr ""
+"<p>哈拉爾三世·哈德拉達（1015–1066）——挪威國王、軍事統帥和斯卡爾德詩人，奧斯陸的創始人。</p><p "
+"class=\"p_spacing\"> </p><p>15 "
+"歲時，他與兄弟聖奧拉夫一起在斯蒂克萊斯塔德戰役中爭奪挪威王位。戰敗後，這位受傷的少年逃離了該國，並在智者雅羅斯拉夫大公的宮廷中尋求庇護。</p><p "
+"class=\"p_spacing\"> </p><p>在 1030–1040 "
+"年代，這位未來的統帥曾在瓦良格衛隊——拜占庭皇帝麾下的一支精銳傭兵部隊——中服役，並參加了小亞細亞、西西里和保加利亞的遠征與戰鬥。</p><p "
+"class=\"p_spacing\"> </p><p>在 1040 "
+"年代，哈拉爾娶了智者雅羅斯拉夫的女兒伊莉莎白，並返回挪威，成為其侄子好人馬格努斯的共治國王，後者去世後成為唯一的國王。</p><p "
+"class=\"p_spacing\"> </p><p>1066 "
+"年，國王試圖征服英格蘭。但挪威軍隊在斯坦福橋戰役中被徹底擊潰，哈拉爾·哈德拉達本人也中箭身亡。</p>"
+
 msgid "IDS_HARD_LEVEL_BOT_STATUS"
 msgstr "機器人。高等 AI。"
 
@@ -38641,6 +39007,12 @@ msgstr "燃料系統受損"
 
 msgid "IDS_HELP_ON_OFF_AD_AND_HE"
 msgstr "開啟/關閉次要武器與防空炮"
+
+msgid "IDS_HELP_PATROL_DIVE_HE"
+msgstr "哨戒轟炸機（HE）"
+
+msgid "IDS_HELP_PATROL_FIGHTER_HE"
+msgstr "哨戒攻擊機（HE）"
 
 msgid "IDS_HELP_PECULIARITIES_AIRCARRIER_1"
 msgstr "飛機"
@@ -39274,7 +39646,7 @@ msgid "IDS_HINT_CHECKBOX_FILTER_GROUP_DISABLE"
 msgstr "重置群組艦艇"
 
 msgid "IDS_HINT_CHECKBOX_FILTER_GROUP_NOT_AVAILABLE"
-msgstr "您尚未將艦艇新增到群組中"
+msgstr "該群組艦艇不可用"
 
 msgid "IDS_HINT_CHECKBOX_FILTER_LEVEL"
 msgstr "顯示 %(level)s 階的艦艇"
@@ -39478,7 +39850,7 @@ msgid "IDS_HINT_CHECKBOX_FILTER_SHIP_CLASS_NOT_AVAILABLE_ELITE"
 msgstr "您沒有精英艦艇"
 
 msgid "IDS_HINT_CHECKBOX_FILTER_SHIP_CLASS_NOT_AVAILABLE_NOT_ELITE"
-msgstr "您沒有已被賦予精英資格的艦艇"
+msgstr "您沒有尚未被賦予精英資格的艦艇"
 
 msgid "IDS_HINT_CHECKBOX_FILTER_SHIP_CLASS_NOT_AVAILABLE_PREMIUM"
 msgstr "您沒有加值艦艇"
@@ -39621,10 +39993,10 @@ msgid "IDS_HINT_GO_TO_RANDOM_BATTLE"
 msgstr "開始隨機戰鬥"
 
 msgid "IDS_HINT_GO_TO_SSE_CHALLENGE"
-msgstr "前往挑戰畫面"
+msgstr "前往挑戰活動頁面"
 
 msgid "IDS_HINT_GO_TO_SSE_EVENT"
-msgstr "前往活動畫面"
+msgstr "前往活動頁面"
 
 msgid "IDS_HINT_GO_TO_SSE_PRIVATETASKSANDCHALLENGES"
 msgstr "前往個人戰鬥任務畫面。"
@@ -39652,9 +40024,6 @@ msgstr "加入頻道"
 
 msgid "IDS_HINT_LEFT_CLICK_FOR_FURTHER_INFO"
 msgstr "檢視詳細資訊"
-
-msgid "IDS_HINT_LEFT_CLICK_FOR_SELECT_EVENT_TYPE"
-msgstr "選擇戰鬥類型"
 
 msgid "IDS_HINT_LEFT_CLICK_TO_GET_DETAILED_SHIP_INFO"
 msgstr "檢視艦艇詳細資訊"
@@ -40856,6 +41225,15 @@ msgstr "關閉"
 
 msgid "IDS_IS_TURNED_ON"
 msgstr "開啟"
+
+msgid "IDS_IS_WRONG_BATTLE_TYPE"
+msgstr "無法在此戰鬥類型中完成"
+
+msgid "IDS_IS_WRONG_SHIP"
+msgstr "無法使用所選艦艇完成"
+
+msgid "IDS_IS_WRONG_SHIP_AND_BATTLE_TYPE"
+msgstr "無法使用所選艦艇在此戰鬥類型中完成"
 
 msgid "IDS_ITALY"
 msgstr "義大利"
@@ -45238,6 +45616,27 @@ msgstr "戰鬥類型規則"
 msgid "IDS_MODAL_WINDOW_BATTLE_RULES_HEADER"
 msgstr "特點"
 
+msgid "IDS_MODAL_WINDOW_BETTING_RULES_HEADER"
+msgstr "規則"
+
+msgid "IDS_MODAL_WINDOW_BETTING_RULES_PARAGRAPH_1_HEADER"
+msgstr "挑戰條件"
+
+msgid "IDS_MODAL_WINDOW_BETTING_RULES_PARAGRAPH_1_TEXT_1"
+msgstr "您可以在接受挑戰之前先查看挑戰條件。"
+
+msgid "IDS_MODAL_WINDOW_BETTING_RULES_PARAGRAPH_1_TEXT_2"
+msgstr "成功達成挑戰的所有條件後，您將獲得獎勵。"
+
+msgid "IDS_MODAL_WINDOW_BETTING_RULES_PARAGRAPH_2_HEADER"
+msgstr "嘗試"
+
+msgid "IDS_MODAL_WINDOW_BETTING_RULES_PARAGRAPH_2_TEXT_1"
+msgstr "您將有多次嘗試完成該挑戰的機會。不同嘗試中獲得的進度不會累計。已開始的嘗試可隨時結束。"
+
+msgid "IDS_MODAL_WINDOW_BETTING_RULES_PARAGRAPH_2_TEXT_2"
+msgstr "您可以暫停挑戰。若要繼續完成該挑戰，請點選「恢復」按鈕。"
+
 msgid "IDS_MODAL_WINDOW_BRAWLBATTLE_RULES_HEADER"
 msgstr "激鬥"
 
@@ -45450,6 +45849,18 @@ msgstr "全部移除"
 
 msgid "IDS_MODAL_WINDOW_ECONOMIC_BOOSTS_UNAVAILABLE_FOR_THAT_SHIP"
 msgstr "沒有可用於此艦艇的經濟加成"
+
+msgid "IDS_MODAL_WINDOW_EMOJI_SELECTOR_HEADER"
+msgstr "表情回應"
+
+msgid "IDS_MODAL_WINDOW_EMOJI_SELECTOR_SECTION_1"
+msgstr "收藏"
+
+msgid "IDS_MODAL_WINDOW_EMOJI_SELECTOR_SECTION_1_DESCRIPTION"
+msgstr "一組可在戰鬥中傳送給其他玩家的表情回應。"
+
+msgid "IDS_MODAL_WINDOW_EMOJI_SELECTOR_SECTION_1_SUBTEXT"
+msgstr "表情回應在戰鬥中不會被消耗。"
 
 msgid "IDS_MODAL_WINDOW_ESCAPE_TO_PORTAL_RESULTS_TITLE"
 msgstr "進襲結果"
@@ -46479,9 +46890,6 @@ msgstr "您成功了！"
 msgid "IDS_MODAL_WINDOW_POSTBATTLE_KEY_BATTLE_RESULTS_EVALUATION_TITLE_7"
 msgstr "您的艦艇已被擊毀。"
 
-msgid "IDS_MODAL_WINDOW_POSTBATTLE_KEY_BATTLE_RESULTS_REWARD_TITLE"
-msgstr "您在戰鬥後的獎勵："
-
 msgid "IDS_MODAL_WINDOW_POSTBATTLE_KEY_BATTLE_RESULTS_TITLE"
 msgstr "您的得分"
 
@@ -47074,7 +47482,7 @@ msgid "IDS_MODULE_TYPE_MINEBOMBER"
 msgstr "水雷轟炸機"
 
 msgid "IDS_MODULE_TYPE_PLANES"
-msgstr "航空大隊"
+msgstr "航空編隊"
 
 msgid "IDS_MODULE_TYPE_PRIMARYWEAPONS"
 msgstr "主要武器"
@@ -48177,6 +48585,13 @@ msgstr "荷蘭"
 
 msgid "IDS_NAVAL_FLAG_NETHERLANDS_DESCRIPTION"
 msgstr "自17世紀以來，紅白藍三色的水平色帶就被用作荷蘭的國旗和海軍旗幟。荷蘭國旗是仍在使用的最古老的三色旗之一。"
+
+msgid "IDS_NAVAL_FLAG_NORTH_KOREA"
+msgstr "朝鮮人民軍海軍"
+
+msgid "IDS_NAVAL_FLAG_NORTH_KOREA_DESCRIPTION"
+msgstr ""
+"朝鮮人民軍海軍的戰鬥艦艇懸掛的旗幟既不同於國旗，也不同於該軍種的軍旗。紅色旗面象徵愛國主義與戰鬥精神。旗面中央是聖山白頭山的圖案，在太陽光芒照耀下，以朝鮮民主主義人民共和國國旗的色彩作緣邊，頂端飾有一顆紅星——象徵革命傳統。藍白兩色象徵著為獨立與社會主義勝利而奮勇前進的純潔理想。"
 
 msgid "IDS_NAVAL_FLAG_NORWAY"
 msgstr "挪威皇家海軍"
@@ -49524,26 +49939,17 @@ msgstr "所有任務"
 msgid "IDS_NEWBIE_QUESTS_FULL_LIST_HEADER"
 msgstr "所有任務"
 
-msgid "IDS_NEWBIE_QUESTS_HEADER"
-msgstr "海軍課程"
-
 msgid "IDS_NEWBIE_QUESTS_RECEIVED_COLON"
 msgstr "已獲得獎勵："
 
 msgid "IDS_NEWBIE_QUESTS_RECEIVED_TOOLTIP_COLON"
 msgstr "獲得獎勵："
 
-msgid "IDS_NEWBIE_QUESTS_RETURN_REWARD_DESC"
-msgstr "完成這些任務將助您復健海戰技能。課程結束後，您將獲得豐厚獎勵！"
-
 msgid "IDS_NEWBIE_QUESTS_REWARD_COLON"
 msgstr "完成獎勵："
 
 msgid "IDS_NEWBIE_QUESTS_REWARD_TOOLTIP_COLON"
 msgstr "完成獎勵："
-
-msgid "IDS_NEWBIE_QUESTS_SHIP_REWARD_DESC"
-msgstr "完成這些任務將助您熟悉海戰世界。課程結束後，您將獲得一艘新艦艇！"
 
 msgid "IDS_NEWBIE_QUESTS_START_TIP_CHAIN_BUTTON"
 msgstr "檢視提示"
@@ -49581,17 +49987,23 @@ msgstr "目前等級："
 msgid "IDS_NEWBIE_QUEST_DONE_TASKS_COUNT"
 msgstr "任務完成數："
 
-msgid "IDS_NEWBIE_QUEST_ICON_HINT_BATTLE_DESC"
-msgstr "此類任務可在戰鬥中完成。通過完成任務，您可以提升艦艇操控技巧、射擊精準度和戰術運用能力。"
+msgid "IDS_NEWBIE_QUEST_ICON_HINT_BATTLE"
+msgstr "此類任務會在戰鬥中完成。完成這些任務後，您將能夠精進艦艇操控技巧、射擊準確度與戰術指揮能力。"
 
-msgid "IDS_NEWBIE_QUEST_ICON_HINT_PREPARATION_DESC"
-msgstr "此類任務可在港口中完成。透過完成任務，您將學會如何管理您的財產，以及整備艦艇。"
+msgid "IDS_NEWBIE_QUEST_ICON_HINT_PREPARATION"
+msgstr "此類任務會在港口中完成。完成這些任務後，您將學會管理自身資產，並為艦艇做好出戰準備。"
 
 msgid "IDS_NEWBIE_QUEST_NEW_TASK_ON_LEVEL"
 msgstr "後續任務將在達到服役等級 %(level)s 後解鎖"
 
+msgid "IDS_NEWBIE_QUEST_N_TASK_NUMBER_PINNED_TASK"
+msgstr "任務%(task)s"
+
 msgid "IDS_NEWBIE_QUEST_N_THRESHOLD"
 msgstr "%(level)s 級："
+
+msgid "IDS_NEWBIE_QUEST_N_THRESHOLD_PINNED_TASK"
+msgstr "等級 %(level)s："
 
 msgid "IDS_NEWBIE_QUEST_PREPARATION_MOTIVATOR_PIN_HINT"
 msgstr "置頂任務"
@@ -49603,7 +50015,7 @@ msgid "IDS_NEWBIE_QUEST_PROGRESSION_HEADER"
 msgstr "進度"
 
 msgid "IDS_NEWBIE_QUEST_PROGRESSION_TOOLTIP_DESC"
-msgstr "每個進度等級包含 5 項任務。完成任務的獎勵會自動發放，最終獎勵將是一艘艦艇！"
+msgstr "完成任務以進入下一進度等級。完成所有等級後，您將獲得最終獎勵！"
 
 msgid "IDS_NEWBIE_QUEST_PROGRESSION_TOOLTIP_HEADER"
 msgstr "進度"
@@ -49822,6 +50234,9 @@ msgstr "402太空站"
 msgid "IDS_NOT_MORE_THAN"
 msgstr "不會超過"
 
+msgid "IDS_NOT_PINNED_TASKS"
+msgstr "其他"
+
 msgid "IDS_NOT_PURCHASED"
 msgstr "尚未購買"
 
@@ -50027,6 +50442,12 @@ msgstr "未指定國籍"
 
 msgid "IDS_NO_NEW_SYSTEM_MESSAGES"
 msgstr "沒有訊息"
+
+msgid "IDS_NO_PINNED_CAMPAIGNS_TASKS"
+msgstr "您尚未選擇任何戰役任務。請在戰鬥任務畫面接取任務，以便在戰鬥中追蹤自己的進度。"
+
+msgid "IDS_NO_PINNED_SSE_TASKS"
+msgstr "您沒有設定優先任務。請在戰鬥任務畫面選擇並置頂這些任務，以便在戰鬥中追蹤自己的進度。"
 
 msgid "IDS_NO_READY_PLAYERS_IN_OTHER_FORMATION_TOOLTIP"
 msgstr "敵方隊伍中的玩家尚未準備好加入戰鬥"
@@ -56285,29 +56706,32 @@ msgstr "AP 彈的裝甲穿透能力"
 msgid "IDS_PARAMS_MODIFIER_ARTILLERYRELOADCOEFF"
 msgstr "主炮組裝填時間"
 
+msgid "IDS_PARAMS_MODIFIER_ASHERANGEBONUS"
+msgstr "高爆彈空襲距離"
+
 msgid "IDS_PARAMS_MODIFIER_ASMAXHEALTHCOEFF"
-msgstr "空襲飛機的血量"
+msgstr "航空編隊飛機血量"
 
 msgid "IDS_PARAMS_MODIFIER_ASNUMPACKSBONUS"
-msgstr "空襲與支援中隊可用次數"
+msgstr "航空編隊可用次數"
 
 msgid "IDS_PARAMS_MODIFIER_ASRELOADTIMECOEFF_AIRCARRIER"
-msgstr "空襲與支援中隊的裝填時間"
+msgstr "航空編隊裝填時間"
 
 msgid "IDS_PARAMS_MODIFIER_ASRELOADTIMECOEFF_AUXILIARY"
-msgstr "空襲與支援中隊的裝填時間"
+msgstr "航空編隊裝填時間"
 
 msgid "IDS_PARAMS_MODIFIER_ASRELOADTIMECOEFF_BATTLESHIP"
-msgstr "空襲與支援中隊的裝填時間"
+msgstr "航空編隊裝填時間"
 
 msgid "IDS_PARAMS_MODIFIER_ASRELOADTIMECOEFF_CRUISER"
-msgstr "空襲與支援中隊的裝填時間"
+msgstr "航空編隊裝填時間"
 
 msgid "IDS_PARAMS_MODIFIER_ASRELOADTIMECOEFF_DESTROYER"
-msgstr "空襲與支援中隊的裝填時間"
+msgstr "航空編隊裝填時間"
 
 msgid "IDS_PARAMS_MODIFIER_ASRELOADTIMECOEFF_SUBMARINE"
-msgstr "空襲與支援中隊的裝填時間"
+msgstr "航空編隊裝填時間"
 
 msgid "IDS_PARAMS_MODIFIER_ATBAHEATTIME"
 msgstr "達到最高效率的所需時間"
@@ -56822,6 +57246,9 @@ msgstr "主炮 SAP 彈的傷害"
 msgid "IDS_PARAMS_MODIFIER_GMDAMAGECOEFF"
 msgstr "主炮砲彈傷害"
 
+msgid "IDS_PARAMS_MODIFIER_GMDRUMSHOTDELAY"
+msgstr "連續齊射的裝填時間，以及齊射之間的間隔"
+
 msgid "IDS_PARAMS_MODIFIER_GMHEAVYCRUISERCALIBERDAMAGECOEFF"
 msgstr "主炮口徑 190 毫米及以上的主炮 AP 彈傷害"
 
@@ -57111,7 +57538,7 @@ msgid "IDS_PARAMS_MODIFIER_HYDROPHONEWAVERADIUS"
 msgstr "艦艇定位"
 
 msgid "IDS_PARAMS_MODIFIER_IGNOREPTZBONUS"
-msgstr "使敵方魚雷防護的效果減弱"
+msgstr "魚雷/水雷命中魚雷防護時造成的傷害"
 
 msgid "IDS_PARAMS_MODIFIER_INFINITEWORKHYDROPHONE"
 msgstr "被動聲納定位"
@@ -57129,7 +57556,7 @@ msgid "IDS_PARAMS_MODIFIER_LASTCHANCERELOADCOEFFICIENTAA"
 msgstr "持續防空傷害"
 
 msgid "IDS_PARAMS_MODIFIER_LASTCHANCERELOADCOEFFICIENT_AIRSUPPORT"
-msgstr "空襲與支援中隊的裝填時間"
+msgstr "航空編隊裝填時間"
 
 msgid "IDS_PARAMS_MODIFIER_LASTCHANCERELOADCOEFFICIENT_ATBA"
 msgstr "副炮裝填時間"
@@ -57768,7 +58195,7 @@ msgid "IDS_PARAMS_MODIFIER_TORPEDOVISIBILITYFACTOR"
 msgstr "海上的魚雷被偵測距離"
 
 msgid "IDS_PARAMS_MODIFIER_UWCOEFFBONUS"
-msgstr "魚雷防護。傷害降低"
+msgstr "魚雷防護被魚雷/水雷命中時受到的傷害"
 
 msgid "IDS_PARAMS_MODIFIER_UWSOURCEDMGREDUCTION"
 msgstr "受到魚雷、水雷和深水炸彈的傷害"
@@ -57820,6 +58247,9 @@ msgstr "艦艇的被偵測距離"
 
 msgid "IDS_PARAMS_MODIFIER_VISIBILITYFACTORBYPLANE"
 msgstr "空中的被偵測距離"
+
+msgid "IDS_PARAMS_MODIFIER_VISIBILITYFACTORINSMOKE"
+msgstr "煙幕中的被偵察範圍"
 
 msgid "IDS_PARAMS_MODIFIER_VISIONDIST"
 msgstr "可偵測範圍"
@@ -58418,10 +58848,13 @@ msgstr "大黃蜂"
 
 msgid "IDS_PASA538_DESCR"
 msgstr ""
-"USS Hornet 是第三艘 Yorktown "
-"級航空母艦，參與過著名的杜立德空襲，並參加了中途島海戰和索羅門群島戰役。在聖克魯斯群島戰役中，Hornet 擊傷了航空母艦 "
-"Shōkaku，但也受到了多次空襲。此航空母艦的發動機被摧毀，因此決定棄艦。儘管美國驅逐艦向她發射了九枚魚雷和數百枚 127 "
-"毫米砲彈，這艘航空母艦仍然浮在水上，直到日本驅逐艦給予了最後一擊。"
+"<p><b>大黃蜂</b>號，約克鎮級航空母艦三號艦，由維吉尼亞州紐波特紐斯造船廠建造。1942 年，該艦被調往太平洋戰區服役。</p><p "
+"class=\"p_spacing\"> </p><p>1942 年 4 月 18 日，<b>大黃蜂</b>號參加了著名的杜立特空襲東京行動。6 "
+"月，該艦參加了中途島海戰，其艦載機重創了日本航空母艦飛龍號，並參與擊沉了巡洋艦三隈號。在 8 "
+"月展開的索羅門群島戰役中，<b>大黃蜂</b>號參與了瓜達康納爾島的攻佔與防守行動。</p><p class=\"p_spacing\"> "
+"</p><p>1942 年 10 月 26 "
+"日，在聖克魯斯群島海戰中，<b>大黃蜂</b>號擊傷了日本航空母艦翔鶴號，但自身也遭到魚雷機和俯衝轟炸機的多次命中。艦上的動力系統完全失效，最終不得不棄艦。美國驅逐艦隨後向她發射了九枚魚雷和數百枚"
+" 127 mm 砲彈，但該艦依然頑強地漂浮在海面上。1942 年 10 月 27 日，<b>大黃蜂</b>號最終被日本驅逐艦發射的魚雷擊沉。</p>"
 
 msgid "IDS_PASA538_FULL"
 msgstr "大黃蜂"
@@ -59063,9 +59496,13 @@ msgstr "麻薩諸塞"
 
 msgid "IDS_PASB518_DESCR"
 msgstr ""
-"USS Massachusetts — 第三艘 South Dakota 級主力艦，在其投入服役後便前往北非支援部隊登陸。1943 "
-"年，她轉移至太平洋，與航空母艦群一同航行。此主力艦參加了吉爾伯特-"
-"馬紹爾群島戰役、菲律賓戰役，以及沖繩島突擊。時至今日此艦艇作為博物館停泊於麻薩諸塞州福爾河。"
+"<p>USS "
+"<b>麻薩諸塞</b>號，南達科他級主力艦的三號艦，建造於麻薩諸塞州昆西的霍河造船廠。完成艦員訓練後，該艦便被派去支援在北非登陸的部隊。</p><p "
+"class=\"p_spacing\"> </p><p>1942 年 11 "
+"月，在卡薩布蘭卡海戰中，<b>麻薩諸塞</b>號與法國主力艦讓·巴爾號展開砲戰，並擊傷了後者。到了 1943 "
+"年，該艦便轉戰到太平洋，先後參加了吉爾伯特群島和馬紹爾群島戰役、菲律賓戰役以及沖繩登陸戰。在其服役生涯中，<b>麻薩諸塞</b>號共獲得了 11 "
+"枚戰鬥之星。</p><p class=\"p_spacing\"> </p><p>1965 "
+"年，該艦被移交給麻薩諸塞州紀念委員會，並作為博物館艦保存至今。</p>"
 
 msgid "IDS_PASB518_FULL"
 msgstr "麻薩諸塞"
@@ -59229,9 +59666,13 @@ msgstr "麻薩諸塞B"
 
 msgid "IDS_PASB598_DESCR"
 msgstr ""
-"USS Massachusetts — 第三艘 South Dakota 級主力艦，在其投入服役後便前往北非支援部隊登陸。1943 "
-"年，她轉移至太平洋，與航空母艦群一同航行。此主力艦參加了吉爾伯特-"
-"馬紹爾群島戰役、菲律賓戰役，以及沖繩島突擊。時至今日此艦艇作為博物館停泊於麻薩諸塞州福爾河。"
+"<p>USS "
+"<b>麻薩諸塞</b>號，南達科他級主力艦的三號艦，建造於麻薩諸塞州昆西的霍河造船廠。完成艦員訓練後，該艦便被派去支援在北非登陸的部隊。</p><p "
+"class=\"p_spacing\"> </p><p>1942 年 11 "
+"月，在卡薩布蘭卡海戰中，<b>麻薩諸塞</b>號與法國主力艦讓·巴爾號展開砲戰，並擊傷了後者。到了 1943 "
+"年，該艦便轉戰到太平洋，先後參加了吉爾伯特群島和馬紹爾群島戰役、菲律賓戰役以及沖繩登陸戰。在其服役生涯中，<b>麻薩諸塞</b>號共獲得了 11 "
+"枚戰鬥之星。</p><p class=\"p_spacing\"> </p><p>1965 "
+"年，該艦被移交給麻薩諸塞州紀念委員會，並作為博物館艦保存至今。</p>"
 
 msgid "IDS_PASB598_FULL"
 msgstr "麻薩諸塞B"
@@ -60306,8 +60747,12 @@ msgstr "塞勒姆"
 
 msgid "IDS_PASC710_DESCR"
 msgstr ""
-"從 1950 年到 1956 年，Des Moines 級巡洋艦 USS Salem 主要服役於地中海，定期擔任美國第六和第二艦隊的旗艦。1956 "
-"年，她在電影《大西洋爭霸戰》中「主演」德國巡洋艦 Admiral Graf Spee。1994年，此巡洋艦退役並改裝成博物館艦艇，現位於馬薩諸塞州昆西。"
+"<p>USS <b>塞勒姆</b>號，得梅因級巡洋艦，建造於麻薩諸塞州昆西的福爾河造船廠。1950 到 1956 "
+"年期間，她主要在地中海執行任務，並多次擔任美國海軍第六艦隊和第二艦隊的旗艦。</p><p class=\"p_spacing\"> "
+"</p><p>1956 "
+"年，<b>塞勒姆</b>號在電影《拉普拉塔河口海戰》中飾演德國重巡洋艦施佩伯爵海軍上將號。三年後，她退出現役，轉入預備役並封存。</p><p "
+"class=\"p_spacing\"> </p><p>1994 "
+"年，<b>塞勒姆</b>號正式從美國海軍艦艇名錄中除籍，並改為博物館艦，如今停泊於她的誕生地——麻薩諸塞州昆西。</p>"
 
 msgid "IDS_PASC710_FULL"
 msgstr "塞勒姆"
@@ -60416,9 +60861,12 @@ msgstr "馬漢"
 
 msgid "IDS_PASD006_DESCR"
 msgstr ""
-"新型驅逐艦的設計本應將魚雷發射器數量增至三座，這是個折衷的選擇，以避免艦身過度擴大和最高航速降低。第二次世界大戰初期，USS Mahan "
-"在突襲馬紹爾群島期間負責為航母群提供掩護。此驅逐艦隨後參加了聖克魯斯群島附近的戰鬥和新幾內亞戰役，她還支援了新不列顛島的登陸部隊。1944 年 12 月"
-" 7 日，Mahan 在雷伊泰灣遭遇神風特攻隊襲擊，受損嚴重。"
+"<p>法拉格特級驅逐艦尚處於設計階段時，美國海軍便認為其魚雷火力不足。</p><p class=\"p_spacing\"> </p><p>於是在 "
+"1933 年 3 "
+"月，新方案被提出。該方案在艦上安裝了三座魚雷發射器，其中兩座佈置於艦體兩舷，另一座則位於艦體中軸線上。這種佈局既增強了魚雷火力，又避免了因艦體過度加寬而影響最高航速。</p><p"
+" class=\"p_spacing\"> </p><p>USS "
+"<b>馬漢</b>號建造於維吉尼亞州里奇蒙。第二次世界大戰期間，她先後在馬紹爾群島空襲行動中為航空母艦提供護航，並參加了聖克魯斯群島海戰和新幾內亞戰役。1944"
+" 年 12 月 7 日，<b>馬漢</b>號在雷伊泰灣被神風特攻隊重創，最終因受損過於嚴重，由友軍艦艇擊沉。</p>"
 
 msgid "IDS_PASD006_FULL"
 msgstr "馬漢"
@@ -61065,13 +61513,13 @@ msgstr "抹香鯨"
 
 msgid "IDS_PASS206_DESCR"
 msgstr ""
-"<p>20 世紀 30 年代初，在《倫敦海軍條約》的限制下，美國造船工程師開始探索新型潛艦的最佳設計指標。同時，德國潛艦 U-135 "
+"<p>1930 年代初，在《倫敦海軍條約》的限制下，美國造船工程師開始探索新型潛艦的最佳設計指標。同時，德國潛艦 U-135 "
 "號也對新型潛艦的設計產生了影響：研究人員發現，除續航力外，該艇在其他各方面均優於當時美國海軍的同類潛艦。這些研究與發展最終促成了抹香鯨級潛艦的誕生，而該級潛艦也成為了第二次世界大戰期間美國潛艦設計的基礎。</p><p"
-" class=\"p_spacing\"> "
-"</p><p>USS<b>抹香鯨</b>號建造於緬因州基特里的樸茨茅斯海軍造船廠。該艦是美國海軍首艘在建造過程中大規模採用焊接技術的潛艦。1937 "
+" class=\"p_spacing\"> </p><p>USS "
+"<b>抹香鯨</b>號建造於緬因州基特里的樸茨茅斯海軍造船廠。該艦是美國海軍首艘在建造過程中大規模採用焊接技術的潛艦。1937 "
 "年以前，<b>抹香鯨</b>號一直在太平洋地區服役，隨後被調往加勒比海和巴拿馬運河，並於 1939 "
-"年被調往了夏威夷。第二次世界大戰爆發時，<b>抹香鯨</b>號正駐紮在珍珠港。</p><p class=\"p_spacing\"> "
-"</p><p>1942 年，該艦執行了三次戰鬥巡邏任務，並擊傷一艘日本油輪。此後一直到戰爭結束，她一直被用作訓練艦。</p>"
+"年被調往夏威夷。第二次世界大戰爆發時，<b>抹香鯨</b>號正駐紮在珍珠港。1942 "
+"年，該艦執行了三次戰鬥巡邏任務，並擊傷一艘日本油輪。此後一直到戰爭結束，她一直被用作訓練艦。</p>"
 
 msgid "IDS_PASS206_FULL"
 msgstr "抹香鯨"
@@ -71148,6 +71596,15 @@ msgstr "邪靈"
 msgid "IDS_PCEC163_LEGACY_CAMO"
 msgstr "犯人面具"
 
+msgid "IDS_PCEC500_STARTINGCAMO_TEMPLATE"
+msgstr "模板"
+
+msgid "IDS_PCEC501_COMMONCAMO_TEMPLATE"
+msgstr "模板"
+
+msgid "IDS_PCEC502_SUPERTESTCAMO_TEMPLATE"
+msgstr "模板"
+
 msgid "IDS_PCEC990_TRIALS_BUDENY"
 msgstr "目標"
 
@@ -77018,6 +77475,24 @@ msgstr "先軍"
 msgid "IDS_PCEE856_SONGUN_FLAG_DESCRIPTION"
 msgstr "先軍——北韓的國家政策，形成於 20 世紀 90 年代。其主要原則為「軍隊第一」，宣告了武裝力量在國家和社會生活中的主導作用。"
 
+msgid "IDS_PCEE857_QINGDI_FLAG"
+msgstr "青帝"
+
+msgid "IDS_PCEE857_QINGDI_FLAG_DESCRIPTION"
+msgstr ""
+"漢字「紅」表示紅色，在中國文化中象徵幸福、好運和繁榮。紅色與中國新年的慶祝活動密切相關：人們用這種顏色的紙質裝飾品裝點房屋和街道，並把錢裝進紅包裡，祝願親人來年安康順遂。"
+
+msgid "IDS_PCEE858_EU_CA_FLAG"
+msgstr "瑞典-挪威聯合王國"
+
+msgid "IDS_PCEE858_EU_CA_FLAG_DESCRIPTION"
+msgstr ""
+"瑞典-挪威聯合王國將兩個王國置於同一位君主的統治之下，存在於 1814 年至 1905 年。1844 "
+"年，該聯合有了自己的旗幟，其中融合了兩國國旗的顏色。它被用作軍艦艦首旗，也被繪於瑞典和挪威國旗的左上角。"
+
+msgid "IDS_PCEE858_EU_CA_FLAG_EXTRA_DESCRIPTION"
+msgstr "為慶祝歐洲巡洋艦在 27.1 版本中開放搶先體驗。"
+
 msgid "IDS_PCEE859_HARALD_HARDRADE_FLAG"
 msgstr "HNoMS哈拉爾·哈德拉達"
 
@@ -77054,6 +77529,14 @@ msgid "IDS_PCEE863_MIKASA_04_FLAG_DESCRIPTION"
 msgstr ""
 "舊日本帝國海軍的海軍上將旗自 1897 年至 1945 年間使用。東鄉平八郎海軍大將曾將該旗懸掛在三笠號主力艦上，後者是日俄戰爭時期聯合艦隊的旗艦。"
 
+msgid "IDS_PCEE865_ANSHAN_FLAG"
+msgstr "鞍山"
+
+msgid "IDS_PCEE865_ANSHAN_FLAG_DESCRIPTION"
+msgstr ""
+"1954 "
+"年，中華人民共和國設立了「全國人民慰問人民解放軍代表團紀念章」（俄收藏界俗稱「軍事功勳獎章」），以表彰中國人民解放軍戰士在爭取國家自由和獨立鬥爭中的功績。中國人民解放軍全體人員、來自蘇聯的軍事顧問以及海軍軍官均獲頒此獎章。"
+
 msgid "IDS_PCEE866_BEATTY_FLAG"
 msgstr "HMS 貝蒂"
 
@@ -77069,6 +77552,12 @@ msgid "IDS_PCEE867_DUGUESCLIN_FLAG_DESCRIPTION"
 msgstr ""
 "貝特朗·杜·蓋克蘭是百年戰爭（1337-1453）時期的法國軍事統帥。他以善於強攻防禦堅固的要塞而聞名，並於 1370 "
 "年被任命為法國王室統帥——即全軍總司令。杜·蓋克蘭的家族紋章上繪有一隻被紅色斜帶貫穿的黑色雙頭鷹。"
+
+msgid "IDS_PCEE873_HIJIRI_FLAG"
+msgstr "聖"
+
+msgid "IDS_PCEE873_HIJIRI_FLAG_DESCRIPTION"
+msgstr "708 年，在秩父地區發現了日本列島上的第一處銅礦。在開始開採金屬並鑄造最早錢幣的同時，礦山附近修建了聖神社，以祭祀賜予國家財富的眾神。"
 
 msgid "IDS_PCEE998_SECRETSANTA_2"
 msgstr "2016 年聖誕老人召集令"
@@ -88802,8 +89291,29 @@ msgstr "Pyotr Velikiy"
 msgid "IDS_PFAB501_BEARN_STOCK"
 msgstr "勒瓦瑟 PL.108 "
 
+msgid "IDS_PFAB502_JOFFRE_TB"
+msgstr "Breguet Br.810"
+
+msgid "IDS_PFAB701_TONNERE_TB"
+msgstr "Bloch MB.175T"
+
+msgid "IDS_PFAB911_FOUDRE_TB"
+msgstr "S.O.8000 Narval"
+
 msgid "IDS_PFAD501_BEARN_STOCK"
 msgstr "沃特 V-156F"
+
+msgid "IDS_PFAD502_JOFFRE_DB"
+msgstr "Breguet Br.810"
+
+msgid "IDS_PFAD503_JOFFRE_PATROL_DB"
+msgstr "Breguet Br.810"
+
+msgid "IDS_PFAD701_TONNERE_DB"
+msgstr "Bloch MB.170 B3"
+
+msgid "IDS_PFAD702_TONNERRE_PATROL_DB"
+msgstr "Bloch MB.170 B3"
 
 msgid "IDS_PFAD901_ASW_T6"
 msgstr "寶璣 Вr.521 比塞大"
@@ -88823,6 +89333,18 @@ msgstr "LeO H-470"
 msgid "IDS_PFAD907_ASW_T6_CV"
 msgstr "寶璣 Вr.521 比塞大"
 
+msgid "IDS_PFAD908_ASW_T8_CV"
+msgstr "Bloch MB.170 B.3"
+
+msgid "IDS_PFAD909_ASW_T10_CV"
+msgstr "Br.521 Bizerte"
+
+msgid "IDS_PFAD911_FOUDRE_DB"
+msgstr "SNCAC NC.1070"
+
+msgid "IDS_PFAD921_FOUDRE_PATROL_DB"
+msgstr "SNCAC NC.1070"
+
 msgid "IDS_PFAF001_HD780"
 msgstr "地瓦丁 HD.780"
 
@@ -88840,6 +89362,24 @@ msgstr "布洛赫 MB.157"
 
 msgid "IDS_PFAF501_BEARN_STOCK"
 msgstr "地瓦丁 D.373"
+
+msgid "IDS_PFAF504_JOFFRE_PATROL_FIGHTER"
+msgstr "Dewoitine D.790"
+
+msgid "IDS_PFAF505_JOFFRE_SUPP_INTERCEPTOR"
+msgstr "Dewoitine D.790"
+
+msgid "IDS_PFAF711_TONERRE_PATROL_FIGHTER"
+msgstr "Dewoitine D.551"
+
+msgid "IDS_PFAF721_TONNERRE_SUPP_INTERCEPTOR"
+msgstr "Dewoitine D.551"
+
+msgid "IDS_PFAF921_FOUDRE_PATROL_FIGHTER"
+msgstr "SNCASE SE.580"
+
+msgid "IDS_PFAF931_FOUDRE_SUPP_INTERCEPTOR"
+msgstr "SNCASE SE.580"
 
 msgid "IDS_PFAL501_BEARN_STOCK"
 msgstr "沃特 V-156F"
@@ -89843,6 +90383,27 @@ msgstr "305 mm HE OEA Mle 1910 mod.1"
 msgid "IDS_PFPB001_BEARN_STOCK"
 msgstr "150-kg G.P. Mle 1930"
 
+msgid "IDS_PFPB002_GP50"
+msgstr "50-kg G.P. Mle 1930"
+
+msgid "IDS_PFPB003_GP100"
+msgstr "100-kg G.P. Mle 1930"
+
+msgid "IDS_PFPB004_GP500"
+msgstr "500-kg G.P. Mle 1930 perforante"
+
+msgid "IDS_PFPB005_TYPE_M_720KG"
+msgstr "720-kg Type M perforante"
+
+msgid "IDS_PFPB006_GP50_HE"
+msgstr "50-kg G.P. Mle 1930"
+
+msgid "IDS_PFPB007_GP500_HE"
+msgstr "500-kg G.P. Mle 1930 explosive"
+
+msgid "IDS_PFPB008_TYPE_M_720KG_HE"
+msgstr "720-kg Type M explosive"
+
 msgid "IDS_PFPD100_DEPTH_113KG"
 msgstr "250 lb. Bomb Mk VIII"
 
@@ -89864,8 +90425,20 @@ msgstr "650-lb. Bomb Mk 55"
 msgid "IDS_PFPD106_DEPTH_CV_6"
 msgstr "100-lb. Bomb Mk VIII"
 
+msgid "IDS_PFPD107_DEPTH_CV_T8"
+msgstr "500-kg G.P. Mle 1930"
+
+msgid "IDS_PFPD108_DEPTH_CV_T10"
+msgstr "720-kg Type M"
+
 msgid "IDS_PFPR001_BEARN_STOCK"
 msgstr "RP3 25lb"
+
+msgid "IDS_PFPR002_RP3_18LB_HE_MK1"
+msgstr "PdR-3 18 lb Mle 1"
+
+msgid "IDS_PFPR003_RP3_60LB_HE_NO1_MK1"
+msgstr "PdR-3 60 lb No1 Mle 1"
 
 msgid "IDS_PFPS001_BEARN_STOCK"
 msgstr "500-kg G.P. Mle 1930"
@@ -89968,6 +90541,70 @@ msgstr "Torped M1947 mod 3"
 
 msgid "IDS_PFPT034_DUGUESCLIN"
 msgstr "550 mm 23DT"
+
+msgid "IDS_PFPT035_M26DAC"
+msgstr "400-мм M26DAC"
+
+msgid "IDS_PFPT036_M26DA"
+msgstr "400-мм M26DA"
+
+msgid "IDS_PFSA106"
+msgstr "霞飛"
+
+msgid "IDS_PFSA106_DESCR"
+msgstr ""
+"<p>法國海軍唯一的航空母艦貝阿恩航速較低，無法滿足與最新型敦克爾克級和黎希留級主力艦協同行動的需求。因此，在 1936 "
+"年時，法國海軍開始著手設計新型的高速航空母艦。該艦計畫採用與當時正在研發的德·格拉斯級巡洋艦類似的動力系統。</p><p "
+"class=\"p_spacing\"> </p><p>該級首艦<b>霞飛</b>號於 1938 年 11 月 18 "
+"日在聖納澤爾的龐韋特造船廠鋪設龍骨。但在 1940 "
+"年法國投降後，該艦的建造工作被迫中止。第二次世界大戰期間及戰後，曾有多個續建方案被提出，但最終均未能付諸實施。</p>"
+
+msgid "IDS_PFSA106_FULL"
+msgstr "霞飛"
+
+msgid "IDS_PFSA106_NUMBER"
+msgstr "1"
+
+msgid "IDS_PFSA106_YEAR"
+msgstr "1938"
+
+msgid "IDS_PFSA108"
+msgstr "怒雷"
+
+msgid "IDS_PFSA108_DESCR"
+msgstr ""
+"<p>第二次世界大戰結束後，法國幾乎需要從頭開始重建本國海軍。鑑於航空母艦在戰爭期間展現出的卓越效率，航空母艦的發展工作成為了法國海軍重建的重點方向之一。</p><p"
+" class=\"p_spacing\"> "
+"</p><p>最初的方案之一是繼續建造戰前已經鋪設龍骨的霞飛號航空母艦，但需要對原設計進行大幅修改以適應時代。為此，法國制定了兩種方案。兩種方案都包括了增加航空燃油儲備量、調整機庫和飛機升降機的布局，以及加強防空武器配置的改動。</p>"
+
+msgid "IDS_PFSA108_FULL"
+msgstr "怒雷"
+
+msgid "IDS_PFSA108_NUMBER"
+msgstr "1"
+
+msgid "IDS_PFSA108_YEAR"
+msgstr "1945"
+
+msgid "IDS_PFSA110"
+msgstr "驚雷"
+
+msgid "IDS_PFSA110_DESCR"
+msgstr ""
+"<p>第二次世界大戰結束後，法國幾乎需要從頭開始重建本國海軍。在法國海軍新的發展規劃中，航空母艦佔據了重要的地位，因為這種艦種在戰爭期間的作戰效率得到了充分的肯定。</p><p"
+" class=\"p_spacing\"> </p><p>1943 "
+"年，法國曾提出將尚未完工、已轉由自由法國海軍控制的<b>讓·巴爾</b>號主力艦改造為航空母艦的構想。然而，由於資源短缺，這一計畫最終被迫擱置。1945"
+" 年，法國重新考慮了該方案，預計改造費用為 35 億到 50 億法郎，工期三到五年。</p><p class=\"p_spacing\"> "
+"</p><p>然而，戰後法國的經濟狀況以及造船能力的限制，該構想難以實施。此外，改造而來的航空母艦在艦載機數量方面也將遜於當時英國和美國的現代化航空母艦。最終，法國放棄了該計畫，轉而按照略作修改的原設計繼續建造<b>讓·巴爾</b>號主力艦。</p>"
+
+msgid "IDS_PFSA110_FULL"
+msgstr "驚雷"
+
+msgid "IDS_PFSA110_NUMBER"
+msgstr "1"
+
+msgid "IDS_PFSA110_YEAR"
+msgstr "1945"
 
 msgid "IDS_PFSA506"
 msgstr "貝亞恩"
@@ -91668,8 +92305,26 @@ msgstr "431 mm/50 Mle 1940（炮塔）"
 msgid "IDS_PFUA991_C10_ART_STOCK"
 msgstr "240 mm/55 Schneider Mle 1930（炮塔）"
 
+msgid "IDS_PFUB531_CV6_TB"
+msgstr "Breguet Br.810"
+
+msgid "IDS_PFUB720_CV8_TB"
+msgstr "Bloch MB.175T"
+
+msgid "IDS_PFUB920_CV10_TB"
+msgstr "S.O.8000 Narval"
+
 msgid "IDS_PFUD501_DB_BEARN"
 msgstr "沃特 V-156F"
+
+msgid "IDS_PFUD531_CV6_DB"
+msgstr "Breguet Br.810"
+
+msgid "IDS_PFUD720_CV8_DB"
+msgstr "Bloch MB.170 B3"
+
+msgid "IDS_PFUD920_CV10_DB"
+msgstr "SNCAC NC.1070"
 
 msgid "IDS_PFUE001_C1_ENG_STOCK"
 msgstr "推進系統：3,200 匹馬力"
@@ -91761,6 +92416,9 @@ msgstr "推進系統：110,000 匹馬力"
 msgid "IDS_PFUE522_ENG_AIGLE"
 msgstr "推進系統：68,000 匹馬力"
 
+msgid "IDS_PFUE531_CV6_ENG"
+msgstr "推進系統：125,000 匹馬力"
+
 msgid "IDS_PFUE601_C7_ENG_STOCK"
 msgstr "推進系統：84,000 匹馬力"
 
@@ -91826,6 +92484,9 @@ msgstr "推進系統：86,433 匹馬力"
 
 msgid "IDS_PFUE715_ENG_TST_TERRIBLE"
 msgstr "推進系統：86,433 匹馬力"
+
+msgid "IDS_PFUE720_CV8_ENG"
+msgstr "推進系統：141,000 匹馬力"
 
 msgid "IDS_PFUE801_C9_ENG_STOCK"
 msgstr "推進系統：120,000 匹馬力"
@@ -91926,6 +92587,9 @@ msgstr "推進系統：240,000 匹馬力"
 msgid "IDS_PFUE919_ENG_DUGUESCLIN"
 msgstr "推進系統：132,000 匹馬力"
 
+msgid "IDS_PFUE920_CV10_ENG"
+msgstr "推進系統：178,000 匹馬力"
+
 msgid "IDS_PFUE930_C11_ENG_STOCK"
 msgstr "推進系統：220,000 匹馬力"
 
@@ -91937,6 +92601,15 @@ msgstr "推進系統：220,000 匹馬力"
 
 msgid "IDS_PFUF501_FC1_BEARN"
 msgstr "Contrôle de vol Mle 6"
+
+msgid "IDS_PFUF531_CV6_FC"
+msgstr "Contrôle de vol Mle 6"
+
+msgid "IDS_PFUF720_CV8_FC"
+msgstr "Contrôle de vol Mle 8"
+
+msgid "IDS_PFUF920_CV10_FC"
+msgstr "Contrôle de vol Mle 10"
 
 msgid "IDS_PFUH001_C1_HULL_A"
 msgstr "Bougainville (A)"
@@ -92058,6 +92731,9 @@ msgstr "Normandie (A)"
 msgid "IDS_PFUH522_B6_HULL_B"
 msgstr "Normandie (B)"
 
+msgid "IDS_PFUH531_CV6_HULL"
+msgstr "霞飛"
+
 msgid "IDS_PFUH601_C7_HULL_A"
 msgstr "Algérie (A)"
 
@@ -92138,6 +92814,9 @@ msgstr "非洲女郎"
 
 msgid "IDS_PFUH718_HULL_BLACK_GASCOGNE"
 msgstr "加斯科涅B"
+
+msgid "IDS_PFUH720_CV8_HULL"
+msgstr "怒雷"
 
 msgid "IDS_PFUH801_C9_HULL_A"
 msgstr "Saint-Louis (A)"
@@ -92246,6 +92925,9 @@ msgstr "拉羅謝爾"
 
 msgid "IDS_PFUH919_DUGUESCLIN"
 msgstr "杜·蓋克蘭"
+
+msgid "IDS_PFUH920_CV10_HULL"
+msgstr "驚雷"
 
 msgid "IDS_PFUH930_C11_HULL_STOCK"
 msgstr "Condé"
@@ -100907,6 +101589,9 @@ msgstr "聲納音波較寬"
 msgid "IDS_PINGER_WAVE_WIDTH_LOW"
 msgstr "聲納音波較窄"
 
+msgid "IDS_PINNED_TASKS"
+msgstr "優先"
+
 msgid "IDS_PIPA002_152MM_53_HE_DUCA"
 msgstr "152 mm proiettili HE"
 
@@ -104007,7 +104692,7 @@ msgid "IDS_PJAM530_KUZURYU_TOP"
 msgstr "愛知 M6A1B 「南山」"
 
 msgid "IDS_PJAS001_F1M2"
-msgstr "三菱 零式水觀"
+msgstr "三菱 F1M2 零式水觀"
 
 msgid "IDS_PJAS002_YOKOSUKA_E1Y"
 msgstr "橫須賀 一四式水偵"
@@ -104037,7 +104722,7 @@ msgid "IDS_PJAS010_KAWANISHI_E7K"
 msgstr "川西 九四式水偵"
 
 msgid "IDS_PJAS901"
-msgstr "三菱 零式水練"
+msgstr "三菱 F1M2-K 零式練習水觀"
 
 msgid "IDS_PJEE001_JAPAN_DESC"
 msgstr "位於白色旗幟的中央有著一個象徵著太陽升起的紅色圓圈，這是日本的古老民族象徵。"
@@ -104770,6 +105455,12 @@ msgstr "356 mm/45 41st Year Type（雙聯裝炮塔）"
 
 msgid "IDS_PJGM243_406MM_52_MK_5_16_QUADRUPLE"
 msgstr "406 mm/52（MK-5-16 炮座）"
+
+msgid "IDS_PJGM251_203MM_50_TRIPLE"
+msgstr "203 mm/50 3rd Year Type No.2（三聯裝炮塔）"
+
+msgid "IDS_PJGM252_203MM_50_TRIPLE_RF"
+msgstr "203 mm/50 3rd Year Type No.2（三聯裝炮塔）"
 
 msgid "IDS_PJGM538_5IN54_MK16"
 msgstr "127 mm/54 Mk.16（Mk.39 炮座）"
@@ -105647,6 +106338,12 @@ msgstr "457 mm AP/APC Type91"
 msgid "IDS_PJPA188_457MM_HE_HAKUSAN"
 msgstr "457 mm HE Type0"
 
+msgid "IDS_PJPA189_203MM_HE_HIJIRI"
+msgstr "203 mm HE Type0"
+
+msgid "IDS_PJPA190_203MM_AP_HIJIRI"
+msgstr "203 mm AP Type91"
+
 msgid "IDS_PJPA301_SHELL_305MM_AP_850LBS_SAND"
 msgstr "305 mm AP 850 lb mod.1"
 
@@ -106139,6 +106836,12 @@ msgstr "Type95 mod. 5"
 msgid "IDS_PJPT071_CHOKAI"
 msgstr "Type93"
 
+msgid "IDS_PJPT072_HIJIRI"
+msgstr "Type93 mod. 3"
+
+msgid "IDS_PJPT073_HIJIRI_2"
+msgstr "Type93"
+
 msgid "IDS_PJPT104_HOSHO_STOCK"
 msgstr "Type 91 mod. 0"
 
@@ -106571,7 +107274,7 @@ msgid "IDS_PJSA908"
 msgstr "喜鶴"
 
 msgid "IDS_PJSA908_DESCR"
-msgstr "高航速航空母艦，具有以其尺寸而言良好的反魚雷防護。此艦艇一部分的航空大隊配備了發煙機，使它們能迅速製造煙幕。"
+msgstr "這艘高航速航空母艦就其尺寸而言，具有良好的反魚雷防護。此艦艇的部分航空編隊配備了發煙機，能夠迅速製造煙幕。"
 
 msgid "IDS_PJSA908_FULL"
 msgstr "喜鶴"
@@ -108058,13 +108761,13 @@ msgstr "鳥海"
 
 msgid "IDS_PJSC529_DESCR"
 msgstr ""
-"<p>高雄級巡洋艦四號艦由三菱長期造船廠所建造。在第四艦隊事件暴露出日本艦艇船體結構強度不足後，<b>鳥海</b>號於 1936 到 1937 "
-"年間在橫須賀進行了現代化改造。</p><p class=\"p_spacing\"> </p><p>1941 年底，該艦參與了馬來亞作戰；1942 "
+"<p>高雄級巡洋艦四號艦由三菱長崎造船廠所建造。在第四艦隊事件暴露出日本艦艇船體結構強度不足後，<b>鳥海</b>號於 1936 到 1937 "
+"年間在橫須賀進行了現代化改裝。</p><p class=\"p_spacing\"> </p><p>1941 年底，該艦參與了馬來亞作戰；1942 "
 "年又先後投入婆羅洲、蘇門答臘和爪哇的登陸行動。同年 4 月，<b>鳥海</b>號還參加了印度洋通商破壞作戰。1942 年 8 "
-"月，在薩沃島海戰中，<b>鳥海</b>號與第 6 巡洋艦戰隊協同擊沉了 4 艘敵艦。1943 年，該艦又在橫須賀進行了兩次改造。</p><p "
-"class=\"p_spacing\"> </p><p>1944 "
-"年，<b>鳥海</b>號參加了馬里亞納海戰，並在第三次改造結束後投入到了雷伊泰灣海戰中。10 月 25 "
-"日，她被護航航空母艦基昆灣號的艦載機所投下的多枚航空炸彈命中，因此失去動力並發生了嚴重火災，最終無法控制。船員撤離後，<b>鳥海</b>號被驅逐艦藤波號發射魚雷擊沉。</p>"
+"月，在薩沃島海戰中，<b>鳥海</b>號與第 6 巡洋艦戰隊協同擊沉了 4 艘敵艦。1943 年，該艦又在橫須賀進行了兩次改裝。</p><p "
+"class=\"p_spacing\"> </p><p>1944 年，<b>鳥海</b>號參加了馬里亞納海戰，並在第三次改裝結束後投入萊特灣海戰。10 "
+"月 25 "
+"日，該艦遭護航航空母艦基昆灣號的艦載機所投下的多枚航空炸彈命中，因而失去動力並發生嚴重火災，最終失控。船員撤離後，<b>鳥海</b>號被驅逐艦藤波號發射魚雷擊沉。</p>"
 
 msgid "IDS_PJSC529_FULL"
 msgstr "鳥海"
@@ -108092,6 +108795,26 @@ msgstr "1"
 
 msgid "IDS_PJSC530_YEAR"
 msgstr "1944"
+
+msgid "IDS_PJSC539"
+msgstr "聖"
+
+msgid "IDS_PJSC539_DESCR"
+msgstr ""
+"<p>第一次世界大戰期間，海軍造船工程師平賀讓提出了一型排水量達 11,000 噸的輕巡洋艦方案，名為「設計 X」。該方案計畫裝備三到四門單裝 305 "
+"mm 火炮。從設計理念來看，該艦與美國海軍在同一時期所提出的偵察巡洋艦草案類似。</p><p class=\"p_spacing\"> "
+"</p><p>20 世紀 20 年代初，該方案在經過修改後，成為了一型重巡洋艦，裝備有三座三聯裝 203 mm "
+"火炮，並配有新型高平兩用炮和魚雷發射管。該艦的設計初衷是與吹雪級驅逐艦協同行動。</p><p class=\"p_spacing\"> "
+"</p><p>然而，這一方案最終未能實現。日本海軍沒有選擇建造新型巡洋艦，而是決定以當時正在建造的古鷹級巡洋艦為基礎進行改進。</p>"
+
+msgid "IDS_PJSC539_FULL"
+msgstr "聖"
+
+msgid "IDS_PJSC539_NUMBER"
+msgstr "1"
+
+msgid "IDS_PJSC539_YEAR"
+msgstr "1922"
 
 msgid "IDS_PJSC540"
 msgstr "築後"
@@ -109644,6 +110367,9 @@ msgstr "410 mm/50 10th Year Type Mod.A（三聯裝炮塔）"
 msgid "IDS_PJUA821_C9_ART_STOCK"
 msgstr "203 mm/50 3rd Year Type No.2（E 式炮塔）"
 
+msgid "IDS_PJUA829_ART_HIJIRI"
+msgstr "203 mm/50 3rd Year Type No.2（三聯裝炮塔）"
+
 msgid "IDS_PJUA831_D9_ART_STOCK"
 msgstr "127 mm/50 3rd Year Type（C 型炮座）"
 
@@ -110477,6 +111203,9 @@ msgstr "推進系統：135,000 匹馬力"
 
 msgid "IDS_PJUE822_B9_ENG_STOCK"
 msgstr "推進系統：132,000 匹馬力"
+
+msgid "IDS_PJUE829_ENG_HIJIRI"
+msgstr "推進系統：137,500 匹馬力"
 
 msgid "IDS_PJUE831_C9_ENG_STOCK"
 msgstr "推進系統：152,000 匹馬力"
@@ -111359,6 +112088,9 @@ msgstr "Taihō (A)"
 msgid "IDS_PJUH822_TAIHO_1945"
 msgstr "Taihō (B)"
 
+msgid "IDS_PJUH829_HULL_HIJIRI"
+msgstr "聖"
+
 msgid "IDS_PJUH831_IZUMO_1938"
 msgstr "Izumo (A)"
 
@@ -112154,6 +112886,9 @@ msgstr "Type9"
 msgid "IDS_PJUS828_SUO_RARE_BEAST_BATTLESHIP"
 msgstr "Type8"
 
+msgid "IDS_PJUS829_SUO_HIJIRI"
+msgstr "Type9"
+
 msgid "IDS_PJUS831_SUO"
 msgstr "Type9 mod. 1"
 
@@ -112618,6 +113353,9 @@ msgstr "Type90 mod. 1"
 
 msgid "IDS_PJUT819_TORP_HAKUSAN"
 msgstr "Type8 mod.1"
+
+msgid "IDS_PJUT829_TORP_HIJIRI"
+msgstr "Type93"
 
 msgid "IDS_PJUT901_D10_TORP_STOCK"
 msgstr "Type93"
@@ -113654,7 +114392,7 @@ msgid "IDS_PREFERENCES_KEYBINDINGS_SECTION_HEADER_SHIPS_MOVEMENT"
 msgstr "移動"
 
 msgid "IDS_PREFERENCES_KEYBINDINGS_SECTION_HEADER_SHIPS_RTS_AIR_SUPPORT"
-msgstr "部署支援中隊時的俯視視角"
+msgstr "部署航空編隊時的俯視視角"
 
 msgid "IDS_PREFERENCES_KEYBINDINGS_SECTION_HEADER_SHIPS_SUBMARINE"
 msgstr "潛艦"
@@ -124092,7 +124830,7 @@ msgid "IDS_PVECOMMON_CUSTOM_NAME_COMMAND"
 msgstr "軍隊指揮"
 
 msgid "IDS_PVECOMMON_ENEMY_SUBMARINES"
-msgstr "敵方潛艦"
+msgstr "艘敵方潛艦"
 
 msgid "IDS_PVECOMMON_ENEMY_TORPEDOES_A"
 msgstr "枚魚雷命中我方艦艇"
@@ -125835,6 +126573,12 @@ msgstr "下水儀式"
 
 msgid "IDS_PWES400_TORDENSKJOLD_HOUND"
 msgstr "獵犬"
+
+msgid "IDS_PWES401_LOCHNESS_EA"
+msgstr "晦暗水域"
+
+msgid "IDS_PWES402_JOTUN_EA"
+msgstr "巨魔洞穴"
 
 msgid "IDS_PWES500_HALLAND_NY23"
 msgstr "銀白漩渦"
@@ -129533,7 +130277,7 @@ msgstr "遊騎兵"
 
 msgid "IDS_PXSA807_DESCR"
 msgstr ""
-"美國第一艘擁有特殊結構的航空母艦。此艦搭載了一支大型航空大隊，航速以其艦艇類型來說相當快。她的缺點包括缺乏魚雷防護且飛機升降臺布局不實際，後者拖慢了航空大隊的作業速度。"
+"第一艘採用特殊結構的美國航空母艦。該艦搭載了規模龐大的航空編隊，擁有航空母艦中相當快的航速。但她的缺點包括反魚雷防護欠缺和不實用的飛機升降臺佈局，後者拖慢了航空編隊的作業速度。"
 
 msgid "IDS_PXSA807_FULL"
 msgstr "遊騎兵"
@@ -132965,6 +133709,9 @@ msgstr "宮廷"
 msgid "IDS_PZES310_HUANGDI_GOLD"
 msgstr "龍袍"
 
+msgid "IDS_PZES311_QINGDI_GOLD"
+msgstr "青帝"
+
 msgid "IDS_PZES400_WAAAGH"
 msgstr "Warhammer 40,000 — 歐克蠻族"
 
@@ -134210,7 +134957,11 @@ msgid "IDS_PZSB559"
 msgstr "先軍"
 
 msgid "IDS_PZSB559_DESCR"
-msgstr "用於測試的艦艇。"
+msgstr ""
+"<p>1949 年，朝鮮民主主義人民共和國以內務省海上警備力量為基礎，組建了隸屬於國防部的海軍。其艦隊包括魚雷艇、美國和日本的掃雷艦，其中部分艦艇於 "
+"1948 到 1949 年間隨叛逃的韓國艦艇乘員一同轉入朝鮮海軍。此外，艦隊還擁有一個獵潛艦大隊及其他小型艦艇。</p><p "
+"class=\"p_spacing\"> "
+"</p><p>朝鮮海軍也有可能獲得大型軍艦。第二次世界大戰結束後，蘇聯曾向中國和朝鮮移交自身擄獲的軍事裝備，其中也包括日本裝備。因此，驅逐艦、巡洋艦，甚至主力艦都有可能成為其潛在的移交對象。</p>"
 
 msgid "IDS_PZSB559_FULL"
 msgstr "先軍"
@@ -134219,6 +134970,23 @@ msgid "IDS_PZSB559_NUMBER"
 msgstr "1"
 
 msgid "IDS_PZSB559_YEAR"
+msgstr "1936"
+
+msgid "IDS_PZSB569"
+msgstr "青帝"
+
+msgid "IDS_PZSB569_DESCR"
+msgstr ""
+"<p>在中國神話中，青帝護佑東方，並與木元素相關聯。祂的形象常與傳說中中國第一位帝王伏羲連結在一起。伏羲是一位文化英雄，據傳說，祂教會了人們狩獵和捕魚。</p><p"
+" class=\"p_spacing\"> </p><p>在中國文化中，綠色象徵春天的煥新與自然界的生命力。</p>"
+
+msgid "IDS_PZSB569_FULL"
+msgstr "青帝"
+
+msgid "IDS_PZSB569_NUMBER"
+msgstr "1"
+
+msgid "IDS_PZSB569_YEAR"
 msgstr "1944"
 
 msgid "IDS_PZSB610"
@@ -134595,7 +135363,7 @@ msgid "IDS_PZSD102_YEAR"
 msgstr "1913"
 
 msgid "IDS_PZSD103"
-msgstr "帕巒"
+msgstr "帕鑾"
 
 msgid "IDS_PZSD103_DESCR"
 msgstr ""
@@ -134604,7 +135372,7 @@ msgstr ""
 "Ruang」。此艦艇在第二次世界大戰期間及戰後主要用作培訓目的。"
 
 msgid "IDS_PZSD103_FULL"
-msgstr "帕巒"
+msgstr "帕鑾"
 
 msgid "IDS_PZSD103_NUMBER"
 msgstr "5"
@@ -135058,6 +135826,9 @@ msgstr "152 mm/47 Mk.16（炮塔）"
 msgid "IDS_PZUA813_ART_SONGUN"
 msgstr "380 mm/52 SK C/34（Drh LC/34 炮座）"
 
+msgid "IDS_PZUA814_ART_QINGDI"
+msgstr "380 mm/52 SK C/34（Drh LC/34 炮座）"
+
 msgid "IDS_PZUA900_D11_ART_STOCK"
 msgstr "127 mm/38 Mk.12（Mk.38 炮座）"
 
@@ -135227,6 +135998,9 @@ msgid "IDS_PZUE812_ENG_CHIDI"
 msgstr "推進系統：120,000 匹馬力"
 
 msgid "IDS_PZUE813_ENG_SONGUN"
+msgstr "推進系統：163,026 匹馬力"
+
+msgid "IDS_PZUE814_ENG_QINGDI"
 msgstr "推進系統：163,026 匹馬力"
 
 msgid "IDS_PZUE900_D11_ENG_STOCK"
@@ -135433,6 +136207,9 @@ msgstr "赤帝"
 msgid "IDS_PZUH815_HULL_SONGUN"
 msgstr "先軍"
 
+msgid "IDS_PZUH816_HULL_QINGDI"
+msgstr "青帝"
+
 msgid "IDS_PZUH900_D11_HULL_STOCK"
 msgstr "Kunming"
 
@@ -135631,6 +136408,9 @@ msgstr "Mk9"
 msgid "IDS_PZUS815_SUO_SONGUN"
 msgstr "Mk9"
 
+msgid "IDS_PZUS816_SUO_QINGDI"
+msgstr "Mk9"
+
 msgid "IDS_PZUS900_D11_SUO_STOCK"
 msgstr "Mk11 mod. 1"
 
@@ -135785,6 +136565,9 @@ msgid "IDS_PZUT807_TORP_CHIDI"
 msgstr "533 mm Mk XV"
 
 msgid "IDS_PZUT808_TORP_SONGUN"
+msgstr "G7a T1"
+
+msgid "IDS_PZUT809_TORP_QINGDI"
 msgstr "G7a T1"
 
 msgid "IDS_PZUT900_D11_TORP_STOCK"
@@ -137343,6 +138126,9 @@ msgstr "損失飛機數"
 msgid "IDS_RECEIVED_AIRPLANES_KILLED_HINT"
 msgstr "在此戰鬥中失去的飛機數"
 
+msgid "IDS_RECEIVED_AIRPLANES_KILLED_PATROL_AIRSUP"
+msgstr "損失飛機數"
+
 msgid "IDS_RECEIVED_COLON"
 msgstr "獲得："
 
@@ -138114,9 +138900,6 @@ msgstr "%(_amount)s 天 Lesta 加值帳號"
 msgid "IDS_REWARDS_PL_WOWS_PREMIUM_TITLE"
 msgstr "%(_amount)s 天戰艦加值帳號"
 
-msgid "IDS_REWARDS_RECEIVED"
-msgstr "已獲得獎勵"
-
 msgid "IDS_REWARDS_SALTPETER_TITLE"
 msgstr "%(_amount)s 探險代幣"
 
@@ -138237,6 +139020,12 @@ msgstr "精英指揮官經驗"
 msgid "IDS_REWARD_ELITE_CREW_BOOK_TITLE"
 msgstr "精英指揮官教材"
 
+msgid "IDS_REWARD_EMOJIPACK_PCOP002_DESCRIPTION"
+msgstr "為慶祝農曆新年而推出的表情包。"
+
+msgid "IDS_REWARD_EMOJIPACK_PCOP002_TITLE"
+msgstr "農曆新年"
+
 msgid "IDS_REWARD_EVENTUM_10_TITLE"
 msgstr "海洋代幣"
 
@@ -138247,10 +139036,10 @@ msgid "IDS_REWARD_EVENTUM_2_TITLE"
 msgstr "新年證書"
 
 msgid "IDS_REWARD_EVENTUM_3_TITLE"
-msgstr "賽博代幣"
+msgstr "歐洲代幣"
 
 msgid "IDS_REWARD_EVENTUM_4_TITLE"
-msgstr "古羅斯代幣"
+msgstr "紅色信封"
 
 msgid "IDS_REWARD_EVENTUM_5_TITLE"
 msgstr "地圖碎片"
@@ -139598,51 +140387,57 @@ msgid "IDS_REWARD_LOOTBOX_PCL053_LUNARNY_FREE_SLOT_0_COMMON_GROUP_TITLE_FULL"
 msgstr " "
 
 msgid "IDS_REWARD_LOOTBOX_PCL053_LUNARNY_FREE_SLOT_0_TITLE_FULL"
-msgstr "加值艦艇或永久迷彩"
-
-msgid ""
-"IDS_REWARD_LOOTBOX_PCL053_LUNARNY_FREE_SLOT_0_VALUABLE_GROUP_1_TITLE_FULL"
-msgstr "加值艦艇"
-
-msgid ""
-"IDS_REWARD_LOOTBOX_PCL053_LUNARNY_FREE_SLOT_0_VALUABLE_GROUP_1_TITLE_SHORT"
 msgstr "艦艇"
 
 msgid ""
+"IDS_REWARD_LOOTBOX_PCL053_LUNARNY_FREE_SLOT_0_VALUABLE_GROUP_1_TITLE_FULL"
+msgstr "IX 階艦艇"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL053_LUNARNY_FREE_SLOT_0_VALUABLE_GROUP_1_TITLE_SHORT"
+msgstr "IX 階"
+
+msgid ""
 "IDS_REWARD_LOOTBOX_PCL053_LUNARNY_FREE_SLOT_0_VALUABLE_GROUP_2_TITLE_FULL"
-msgstr "永久迷彩"
+msgstr "VI–VIII 階艦艇"
 
 msgid ""
 "IDS_REWARD_LOOTBOX_PCL053_LUNARNY_FREE_SLOT_0_VALUABLE_GROUP_2_TITLE_SHORT"
-msgstr "迷彩"
+msgstr "VI–VIII 階"
 
 msgid "IDS_REWARD_LOOTBOX_PCL053_LUNARNY_FREE_TITLE"
-msgstr "農曆新年"
+msgstr "紅色寶塔"
 
 msgid "IDS_REWARD_LOOTBOX_PCL053_LUNARNY_FREE_TITLE_QUOTES"
-msgstr "「農曆新年」"
+msgstr "「紅色寶塔」"
 
 msgid "IDS_REWARD_LOOTBOX_PCL054_LUNARNY_PREM_SLOT_0_COMMON_GROUP_TITLE_FULL"
 msgstr " "
 
 msgid "IDS_REWARD_LOOTBOX_PCL054_LUNARNY_PREM_SLOT_0_TITLE_FULL"
-msgstr "加值艦艇或永久迷彩"
-
-msgid ""
-"IDS_REWARD_LOOTBOX_PCL054_LUNARNY_PREM_SLOT_0_VALUABLE_GROUP_1_TITLE_FULL"
-msgstr "加值艦艇"
-
-msgid ""
-"IDS_REWARD_LOOTBOX_PCL054_LUNARNY_PREM_SLOT_0_VALUABLE_GROUP_1_TITLE_SHORT"
 msgstr "艦艇"
 
 msgid ""
+"IDS_REWARD_LOOTBOX_PCL054_LUNARNY_PREM_SLOT_0_VALUABLE_GROUP_1_TITLE_FULL"
+msgstr "IX 階艦艇"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL054_LUNARNY_PREM_SLOT_0_VALUABLE_GROUP_1_TITLE_SHORT"
+msgstr "IX 階"
+
+msgid ""
 "IDS_REWARD_LOOTBOX_PCL054_LUNARNY_PREM_SLOT_0_VALUABLE_GROUP_2_TITLE_FULL"
-msgstr "永久迷彩"
+msgstr "VI–VIII 階艦艇"
 
 msgid ""
 "IDS_REWARD_LOOTBOX_PCL054_LUNARNY_PREM_SLOT_0_VALUABLE_GROUP_2_TITLE_SHORT"
-msgstr "迷彩"
+msgstr "VI–VIII 階"
+
+msgid "IDS_REWARD_LOOTBOX_PCL054_LUNARNY_PREM_SLOT_1_COMMON_GROUP_TITLE_FULL"
+msgstr " "
+
+msgid "IDS_REWARD_LOOTBOX_PCL054_LUNARNY_PREM_SLOT_1_TITLE_FULL"
+msgstr " "
 
 msgid "IDS_REWARD_LOOTBOX_PCL054_LUNARNY_PREM_TITLE"
 msgstr "紅宮"
@@ -144215,11 +145010,11 @@ msgstr "搶先體驗艦艇"
 
 msgid ""
 "IDS_REWARD_LOOTBOX_PCL240_EARLYACCESS_SLOT_0_VALUABLE_GROUP_1_TITLE_FULL"
-msgstr "VIII 階艦艇"
+msgstr "超級艦艇"
 
 msgid ""
 "IDS_REWARD_LOOTBOX_PCL240_EARLYACCESS_SLOT_0_VALUABLE_GROUP_1_TITLE_SHORT"
-msgstr "VIII 階"
+msgstr "超級艦艇"
 
 msgid ""
 "IDS_REWARD_LOOTBOX_PCL240_EARLYACCESS_SLOT_0_VALUABLE_GROUP_2_TITLE_FULL"
@@ -144231,11 +145026,11 @@ msgstr "IX 階"
 
 msgid ""
 "IDS_REWARD_LOOTBOX_PCL240_EARLYACCESS_SLOT_0_VALUABLE_GROUP_3_TITLE_FULL"
-msgstr "超級艦艇"
+msgstr "VIII 階艦艇"
 
 msgid ""
 "IDS_REWARD_LOOTBOX_PCL240_EARLYACCESS_SLOT_0_VALUABLE_GROUP_3_TITLE_SHORT"
-msgstr "超級艦艇"
+msgstr "VIII 階"
 
 msgid "IDS_REWARD_LOOTBOX_PCL240_EARLYACCESS_TITLE"
 msgstr "搶先體驗"
@@ -144752,6 +145547,168 @@ msgstr "偉大宅邸之贈禮"
 
 msgid "IDS_REWARD_LOOTBOX_PCL254_SECRET_CITY_TITLE_QUOTES"
 msgstr "「偉大宅邸之贈禮」"
+
+msgid "IDS_REWARD_LOOTBOX_PCL255_DOUBLOON_1_SLOT_0_COMMON_GROUP_TITLE_FULL"
+msgstr " "
+
+msgid "IDS_REWARD_LOOTBOX_PCL255_DOUBLOON_1_SLOT_0_TITLE_FULL"
+msgstr "貨櫃"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL255_DOUBLOON_1_SLOT_0_VALUABLE_GROUP_1_TITLE_FULL"
+msgstr "貨櫃"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL255_DOUBLOON_1_SLOT_0_VALUABLE_GROUP_1_TITLE_SHORT"
+msgstr " "
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL255_DOUBLOON_1_SLOT_0_VALUABLE_GROUP_2_TITLE_FULL"
+msgstr "貨櫃"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL255_DOUBLOON_1_SLOT_0_VALUABLE_GROUP_2_TITLE_SHORT"
+msgstr " "
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL255_DOUBLOON_1_SLOT_0_VALUABLE_GROUP_3_TITLE_FULL"
+msgstr "貨櫃"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL255_DOUBLOON_1_SLOT_0_VALUABLE_GROUP_3_TITLE_SHORT"
+msgstr " "
+
+msgid "IDS_REWARD_LOOTBOX_PCL255_DOUBLOON_1_TITLE"
+msgstr "貴重貨物"
+
+msgid "IDS_REWARD_LOOTBOX_PCL255_DOUBLOON_1_TITLE_QUOTES"
+msgstr "貴重貨物"
+
+msgid "IDS_REWARD_LOOTBOX_PCL256_DOUBLOON_2_SLOT_0_COMMON_GROUP_TITLE_FULL"
+msgstr " "
+
+msgid "IDS_REWARD_LOOTBOX_PCL256_DOUBLOON_2_SLOT_0_TITLE_FULL"
+msgstr "金幣"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL256_DOUBLOON_2_SLOT_0_VALUABLE_GROUP_1_TITLE_FULL"
+msgstr "10,000 金幣"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL256_DOUBLOON_2_SLOT_0_VALUABLE_GROUP_1_TITLE_SHORT"
+msgstr " "
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL256_DOUBLOON_2_SLOT_0_VALUABLE_GROUP_2_TITLE_FULL"
+msgstr "1,000 金幣"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL256_DOUBLOON_2_SLOT_0_VALUABLE_GROUP_2_TITLE_SHORT"
+msgstr " "
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL256_DOUBLOON_2_SLOT_0_VALUABLE_GROUP_3_TITLE_FULL"
+msgstr "250 金幣"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL256_DOUBLOON_2_SLOT_0_VALUABLE_GROUP_3_TITLE_SHORT"
+msgstr " "
+
+msgid "IDS_REWARD_LOOTBOX_PCL256_DOUBLOON_2_SLOT_1_COMMON_GROUP_TITLE_FULL"
+msgstr " "
+
+msgid "IDS_REWARD_LOOTBOX_PCL256_DOUBLOON_2_SLOT_1_TITLE_FULL"
+msgstr " "
+
+msgid "IDS_REWARD_LOOTBOX_PCL256_DOUBLOON_2_TITLE"
+msgstr "黃金秘藏"
+
+msgid "IDS_REWARD_LOOTBOX_PCL256_DOUBLOON_2_TITLE_QUOTES"
+msgstr "黃金秘藏"
+
+msgid "IDS_REWARD_LOOTBOX_PCL257_DOUBLOON_3_SLOT_0_COMMON_GROUP_TITLE_FULL"
+msgstr " "
+
+msgid "IDS_REWARD_LOOTBOX_PCL257_DOUBLOON_3_SLOT_0_TITLE_FULL"
+msgstr "金幣"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL257_DOUBLOON_3_SLOT_0_VALUABLE_GROUP_1_TITLE_FULL"
+msgstr "50,000 金幣"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL257_DOUBLOON_3_SLOT_0_VALUABLE_GROUP_1_TITLE_SHORT"
+msgstr " "
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL257_DOUBLOON_3_SLOT_0_VALUABLE_GROUP_2_TITLE_FULL"
+msgstr "2,500 金幣"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL257_DOUBLOON_3_SLOT_0_VALUABLE_GROUP_2_TITLE_SHORT"
+msgstr " "
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL257_DOUBLOON_3_SLOT_0_VALUABLE_GROUP_3_TITLE_FULL"
+msgstr "500 金幣"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL257_DOUBLOON_3_SLOT_0_VALUABLE_GROUP_3_TITLE_SHORT"
+msgstr " "
+
+msgid "IDS_REWARD_LOOTBOX_PCL257_DOUBLOON_3_SLOT_1_COMMON_GROUP_TITLE_FULL"
+msgstr " "
+
+msgid "IDS_REWARD_LOOTBOX_PCL257_DOUBLOON_3_SLOT_1_TITLE_FULL"
+msgstr " "
+
+msgid "IDS_REWARD_LOOTBOX_PCL257_DOUBLOON_3_TITLE"
+msgstr "黃金寶庫"
+
+msgid "IDS_REWARD_LOOTBOX_PCL257_DOUBLOON_3_TITLE_QUOTES"
+msgstr "黃金寶庫"
+
+msgid "IDS_REWARD_LOOTBOX_PCL258_DOUBLOON_4_SLOT_0_COMMON_GROUP_TITLE_FULL"
+msgstr " "
+
+msgid "IDS_REWARD_LOOTBOX_PCL258_DOUBLOON_4_SLOT_0_TITLE_FULL"
+msgstr "金幣"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL258_DOUBLOON_4_SLOT_0_VALUABLE_GROUP_1_TITLE_FULL"
+msgstr "500,000 金幣"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL258_DOUBLOON_4_SLOT_0_VALUABLE_GROUP_1_TITLE_SHORT"
+msgstr " "
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL258_DOUBLOON_4_SLOT_0_VALUABLE_GROUP_2_TITLE_FULL"
+msgstr "15,000 金幣"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL258_DOUBLOON_4_SLOT_0_VALUABLE_GROUP_2_TITLE_SHORT"
+msgstr " "
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL258_DOUBLOON_4_SLOT_0_VALUABLE_GROUP_3_TITLE_FULL"
+msgstr "1500 金幣"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL258_DOUBLOON_4_SLOT_0_VALUABLE_GROUP_3_TITLE_SHORT"
+msgstr " "
+
+msgid "IDS_REWARD_LOOTBOX_PCL258_DOUBLOON_4_SLOT_1_COMMON_GROUP_TITLE_FULL"
+msgstr " "
+
+msgid "IDS_REWARD_LOOTBOX_PCL258_DOUBLOON_4_SLOT_1_TITLE_FULL"
+msgstr " "
+
+msgid "IDS_REWARD_LOOTBOX_PCL258_DOUBLOON_4_TITLE"
+msgstr "金山"
+
+msgid "IDS_REWARD_LOOTBOX_PCL258_DOUBLOON_4_TITLE_QUOTES"
+msgstr "金山"
 
 msgid "IDS_REWARD_MAP_UNLOCK_DESCRIPTION"
 msgstr "解鎖戰鬥地圖「戰末灣岸」。"
@@ -145937,6 +146894,9 @@ msgstr "火箭"
 msgid "IDS_ROCKETS_AIRSUP"
 msgstr "火箭"
 
+msgid "IDS_ROCKETS_PATROL_AIRSUP"
+msgstr "火箭彈"
+
 msgid "IDS_ROCKETS_RELEASED"
 msgstr "火箭發射"
 
@@ -146020,9 +146980,6 @@ msgstr "操舵裝置裝甲"
 
 msgid "IDS_RUDDERTOP"
 msgstr "操舵裝置甲板"
-
-msgid "IDS_RULES_DESCRIPTION_DIVIDED_SHIP_RESTRICTIONS"
-msgstr "此模式將於本賽季開放兩次：第一次面向 IX–X 階艦艇，第二次面向 VIII–IX 階艦艇。"
 
 msgid "IDS_RUMBLE"
 msgstr "雷響"
@@ -146352,6 +147309,9 @@ msgid "IDS_SAVE_CHANGES_QUESTION"
 msgstr "要儲存變更？"
 
 msgid "IDS_SAVE_DOGTAG"
+msgstr "儲存"
+
+msgid "IDS_SAVE_EMOJI"
 msgstr "儲存"
 
 msgid "IDS_SAVE_PASSWORD"
@@ -146856,7 +147816,7 @@ msgid "IDS_SCENARIO_TARGET_DESCRIPTION"
 msgstr "透過佔領關鍵地區與擊毀對方艦艇來先敵方隊伍一步達成點數。"
 
 msgid "IDS_SCENARIO_TASKS_TAB"
-msgstr "任務"
+msgstr "戰鬥特點"
 
 msgid "IDS_SCENARIO_TRIALS_TEST"
 msgstr "試煉"
@@ -150388,7 +151348,7 @@ msgid "IDS_SHIP_PARAM_AIMING_TIME"
 msgstr "瞄準時間"
 
 msgid "IDS_SHIP_PARAM_AIRSUPPORT"
-msgstr "支援中隊"
+msgstr "航空編隊"
 
 msgid "IDS_SHIP_PARAM_AIR_DEFENSE"
 msgstr "對空防禦"
@@ -150411,8 +151371,14 @@ msgstr "炸彈類型"
 msgid "IDS_SHIP_PARAM_AIR_SUPPORT_BOMB_PIERCING_HE"
 msgstr "裝甲穿透力"
 
+msgid "IDS_SHIP_PARAM_AIR_SUPPORT_DAMAGE_DEPTHCHARGE"
+msgstr "深水炸彈空襲"
+
+msgid "IDS_SHIP_PARAM_AIR_SUPPORT_DAMAGE_HE"
+msgstr "HE 炸彈空襲"
+
 msgid "IDS_SHIP_PARAM_AIR_SUPPORT_GROUPS"
-msgstr "支援中隊"
+msgstr "航空編隊"
 
 msgid "IDS_SHIP_PARAM_AIR_SUPPORT_GROUPS_TOOLTIP_DESCRIPTION"
 msgstr "為艦艇提供空中支援的飛機。"
@@ -150438,20 +151404,23 @@ msgstr "裝填時間"
 msgid "IDS_SHIP_PARAM_AIR_SUPPORT_SMOKE_PARAMS_TITLE"
 msgstr "煙幕產生器"
 
-msgid "IDS_SHIP_PARAM_AIR_SUPPORT_SQUADRONS_DEPTHCHARGE"
+msgid "IDS_SHIP_PARAM_AIR_SUPPORT_SQUADRONS_DAMAGE_DEPTHCHARGE"
 msgstr "深水炸彈（DC）"
+
+msgid "IDS_SHIP_PARAM_AIR_SUPPORT_SQUADRONS_DAMAGE_HE"
+msgstr "高爆炸彈（HE）"
 
 msgid "IDS_SHIP_PARAM_AIR_SUPPORT_SQUADRONS_FIGHTER"
 msgstr "攔截機"
 
-msgid "IDS_SHIP_PARAM_AIR_SUPPORT_SQUADRONS_HE"
-msgstr "高爆炸彈（HE）"
+msgid "IDS_SHIP_PARAM_AIR_SUPPORT_SQUADRONS_PATROL_DIVE_HE"
+msgstr "巡邏轟炸機（HE）"
+
+msgid "IDS_SHIP_PARAM_AIR_SUPPORT_SQUADRONS_PATROL_FIGHTER_HE"
+msgstr "巡邏攻擊機（HE）"
 
 msgid "IDS_SHIP_PARAM_AIR_SUPPORT_SQUADRONS_SCOUT"
 msgstr "伴航校射偵察機"
-
-msgid "IDS_SHIP_PARAM_AIR_SUPPORT_SQUADRONS_SEAMINE"
-msgstr "雷區"
 
 msgid "IDS_SHIP_PARAM_AIR_SUPPORT_SQUADRONS_SMOKE"
 msgstr "煙幕施放機"
@@ -150750,6 +151719,12 @@ msgstr "深水炸彈"
 msgid "IDS_SHIP_PARAM_DEPTH_CHARGE_BLOW_TIME"
 msgstr "爆炸時間"
 
+msgid "IDS_SHIP_PARAM_DEPTH_CHARGE_BURN_PROB"
+msgstr "造成目標起火的機率"
+
+msgid "IDS_SHIP_PARAM_DEPTH_CHARGE_FLOOD_PROB"
+msgstr "造成進水的機率"
+
 msgid "IDS_SHIP_PARAM_DEPTH_CHARGE_GUNS_COUNT"
 msgstr "反潛炮組數"
 
@@ -151005,6 +151980,9 @@ msgstr "水雷數量"
 msgid "IDS_SHIP_PARAM_MINES_DAMAGE"
 msgstr "水雷傷害"
 
+msgid "IDS_SHIP_PARAM_MINES_FLOOD_PROB"
+msgstr "造成進水的機率"
+
 msgid "IDS_SHIP_PARAM_MISSILES_ALPHA_CHARGES"
 msgstr "自導飛彈"
 
@@ -151174,7 +152152,7 @@ msgid "IDS_SHIP_PARAM_PRIORITY_SECTOR"
 msgstr "優先分區"
 
 msgid "IDS_SHIP_PARAM_PTZDAMAGEPROB"
-msgstr "魚雷防護。傷害降低"
+msgstr "魚雷防護 (TP)"
 
 msgid "IDS_SHIP_PARAM_PTZFLOODPROB"
 msgstr "魚雷防護。進水風險降低"
@@ -151440,6 +152418,9 @@ msgstr "魚雷觸發距離"
 msgid "IDS_SHIP_PARAM_SQUADRON_TORPEDO_DAMAGE"
 msgstr "魚雷最高傷害"
 
+msgid "IDS_SHIP_PARAM_SQUADRON_TORPEDO_FLOOD_PROB"
+msgstr "造成進水的機率"
+
 msgid "IDS_SHIP_PARAM_SQUADRON_TORPEDO_SPEED"
 msgstr "航空魚雷速度"
 
@@ -151553,6 +152534,9 @@ msgstr "無法在最大深度發射"
 
 msgid "IDS_SHIP_PARAM_TORPEDO_DRUM_SHOT_DELAY"
 msgstr "單枚魚雷裝填間隔"
+
+msgid "IDS_SHIP_PARAM_TORPEDO_FLOOD_PROB"
+msgstr "造成進水的機率"
 
 msgid "IDS_SHIP_PARAM_TORPEDO_GUN"
 msgstr "魚雷發射管"
@@ -151881,9 +152865,6 @@ msgstr "艦艇已可研發"
 
 msgid "IDS_SHIP_RENT_CREW_HINT"
 msgstr "艦艇指揮官供租用 %(_timeLeft)s"
-
-msgid "IDS_SHIP_RENT_TIME_IS_UP_TOOLTIP"
-msgstr "在您離開戰鬥或將狀態設置為「尚未準備好」後， 艦艇將從您帳號中移除"
 
 msgid "IDS_SHIP_RENT_UNTIL_ZERO"
 msgstr "艦艇租用期即將到期"
@@ -152229,12 +153210,6 @@ msgstr "深水炸彈"
 
 msgid "IDS_SHOOT_DEPTH_CHARGES_PREF_TOOLTIP_DESCRIPTION"
 msgstr "投放深水炸彈。"
-
-msgid "IDS_SHOOT_MANUAL_AIR_DEFENSE"
-msgstr "防空彈幕"
-
-msgid "IDS_SHOOT_MANUAL_AIR_DEFENSE_PREF_TOOLTIP_DESCRIPTION"
-msgstr "啟用防空彈幕。"
 
 msgid "IDS_SHOOT_SHIFT_BONUS_CHANGED"
 msgstr "「情報欺詐專家」技能已啟動"
@@ -152644,7 +153619,7 @@ msgid "IDS_SKILL_DESC_AA_PRIORITYSECTOR_DAMAGE_CONSTANT"
 msgstr "在面對攻擊中的敵方飛機時按下 [CMD_SET_PRIORITY_SECTOR]，可啟動優先分區。"
 
 msgid "IDS_SKILL_DESC_AA_PRIORITYSECTOR_DAMAGE_CONSTANT_OVERRIDE_FOR_WEB"
-msgstr "提升防空炮和支援中隊的特性。"
+msgstr "提升防空炮和航空編隊的屬性。"
 
 msgid "IDS_SKILL_DESC_ACOUSTIC_SPECIALIST"
 msgstr " "
@@ -152707,7 +153682,7 @@ msgid "IDS_SKILL_DESC_DEFENCE_UW"
 msgstr " "
 
 msgid "IDS_SKILL_DESC_DEFENSE_CRIT_PROBABILITY"
-msgstr "降低主炮、中口徑炮、聲納、魚雷發射管、操舵裝置和引擎失去作用的風險。"
+msgstr "降低主炮塔、中口徑炮塔、魚雷發射管、聲納、操舵裝置和引擎癱瘓的風險。"
 
 msgid "IDS_SKILL_DESC_DEFENSE_HP"
 msgstr " "
@@ -153831,6 +154806,9 @@ msgstr "弗雷德里克 亨利克 查普曼"
 
 msgid "IDS_SOUND_MOD_HANDZO"
 msgstr "結城玉露"
+
+msgid "IDS_SOUND_MOD_HARALD_LEGEND"
+msgstr "哈拉爾·哈德拉達"
 
 msgid "IDS_SOUND_MOD_HIGHSCHOOLFLEET_AKENO_MASHIRO"
 msgstr "HSF 岬明乃(Akeno Misaki)"
@@ -155057,8 +156035,8 @@ msgstr "目前無法命令中隊返航"
 msgid "IDS_SQUADRON_CANT_SWITCH_TO_SHIP"
 msgstr "目前無法返回航空母艦"
 
-msgid "IDS_SQUADRON_SUPPORT"
-msgstr "支援中隊"
+msgid "IDS_SQUADRON_TARGET_ALERT"
+msgstr "被哨戒中隊鎖定"
 
 msgid "IDS_SSCASEMATE"
 msgstr "外板"
@@ -155180,6 +156158,9 @@ msgstr "在艦艇上安裝至少 1 個升級品並加入戰鬥"
 msgid "IDS_SSE_CONDITIONS_BATTLE_WITH_MODERNIZATION_SHORT"
 msgstr "安裝升級品並加入戰鬥"
 
+msgid "IDS_SSE_CONDITIONS_CAMOBOOST_USED_HEADER"
+msgstr "在戰鬥中使用經濟加成"
+
 msgid "IDS_SSE_CONDITIONS_COMPLETE_CHAIN_SHORT"
 msgstr "完成任務鏈"
 
@@ -155240,6 +156221,18 @@ msgstr "獲得勛帶"
 msgid "IDS_SSE_CONDITIONS_GO_INTO_BATTLE_SHORT"
 msgstr "加入戰鬥"
 
+msgid "IDS_SSE_CONDITIONS_INFOTIP_TITLE_CREW"
+msgstr "指揮官"
+
+msgid "IDS_SSE_CONDITIONS_INFOTIP_TITLE_CURRENCY"
+msgstr "資源"
+
+msgid "IDS_SSE_CONDITIONS_INFOTIP_TITLE_LOOTBOX"
+msgstr "貨櫃"
+
+msgid "IDS_SSE_CONDITIONS_INFOTIP_TITLE_SHIP"
+msgstr "艦艇"
+
 msgid "IDS_SSE_CONDITIONS_IN_DIVISION_MEMBER_TYPE_ANY"
 msgstr "（與其他玩家組成分艦隊戰鬥）"
 
@@ -155261,11 +156254,20 @@ msgstr "在艦艇上安裝迷彩"
 msgid "IDS_SSE_CONDITIONS_IS_CLAN_APPLY"
 msgstr "加入公會"
 
+msgid "IDS_SSE_CONDITIONS_IS_CREW_RECEIVED_HEADER"
+msgstr "獲取指揮官"
+
 msgid "IDS_SSE_CONDITIONS_IS_DECAL_INSTALLED"
 msgstr "在艦艇上安裝貼花"
 
+msgid "IDS_SSE_CONDITIONS_IS_DECAL_RECEIVED_HEADER"
+msgstr "獲取貼花"
+
 msgid "IDS_SSE_CONDITIONS_IS_ECOBOOST_INSTALLED"
 msgstr "在艦艇上安裝經濟加成"
+
+msgid "IDS_SSE_CONDITIONS_IS_ECOBOOST_RECEIVED_HEADER"
+msgstr "獲取經濟加成"
 
 msgid "IDS_SSE_CONDITIONS_IS_FREE_XP_EXPLORE"
 msgstr "用自由經驗研發艦艇或配件"
@@ -155273,8 +156275,32 @@ msgstr "用自由經驗研發艦艇或配件"
 msgid "IDS_SSE_CONDITIONS_IS_INVOICE_SELL"
 msgstr "出售價值 %(count)s 銀幣的物品"
 
+msgid "IDS_SSE_CONDITIONS_IS_LOOTBOX_OPEN_HEADER"
+msgstr "開啟貨櫃"
+
 msgid "IDS_SSE_CONDITIONS_IS_MODERNIZATION_INSTALLED"
 msgstr "在艦艇上安裝升級品"
+
+msgid "IDS_SSE_CONDITIONS_IS_MODERNIZATION_RECEIVED_HEADER"
+msgstr "獲取升級品"
+
+msgid "IDS_SSE_CONDITIONS_IS_MONEY_RECEIVED_HEADER"
+msgstr "獲取並消耗資源"
+
+msgid "IDS_SSE_CONDITIONS_IS_MONEY_RECEIVED_MULTI"
+msgstr "獲得列表中的 %(count)s 單位任意資源"
+
+msgid "IDS_SSE_CONDITIONS_IS_MONEY_RECEIVED_SINGLE"
+msgstr "獲取資源："
+
+msgid "IDS_SSE_CONDITIONS_IS_MONEY_SPENT_HEADER"
+msgstr "獲取並消耗資源"
+
+msgid "IDS_SSE_CONDITIONS_IS_MONEY_SPENT_MULTI"
+msgstr "消耗清單中的任意資源 %(count)s 單位"
+
+msgid "IDS_SSE_CONDITIONS_IS_MONEY_SPENT_SINGLE"
+msgstr "消耗資源："
 
 msgid "IDS_SSE_CONDITIONS_IS_MY_CREW_SKILL_LEARNED"
 msgstr "學習指揮官技能"
@@ -155285,8 +156311,29 @@ msgstr "（駕駛 %(level)s%(nation)s%(shipClass)s）"
 msgid "IDS_SSE_CONDITIONS_IS_MY_SHIP_UPGRADEABLE"
 msgstr "（駕駛 %(level)s%(nation)s可研發%(shipClass)s）"
 
+msgid "IDS_SSE_CONDITIONS_IS_PERMOFLAGE_RECEIVED_HEADER"
+msgstr "獲取迷彩"
+
+msgid "IDS_SSE_CONDITIONS_IS_SHIP_EXPLORED_CONCRETE_SINGLE"
+msgstr "研發艦艇"
+
+msgid "IDS_SSE_CONDITIONS_IS_SHIP_EXPLORED_HEADER"
+msgstr "研發艦艇"
+
+msgid "IDS_SSE_CONDITIONS_IS_SHIP_RECEIVED_CONCRETE_SINGLE"
+msgstr "獲取艦艇："
+
+msgid "IDS_SSE_CONDITIONS_IS_SHIP_RECEIVED_HEADER"
+msgstr "獲取艦艇"
+
 msgid "IDS_SSE_CONDITIONS_IS_SIGNALS_INSTALLED"
 msgstr "在艦艇上安裝信號旗"
+
+msgid "IDS_SSE_CONDITIONS_IS_SIGNALS_RECEIVED_HEADER"
+msgstr "獲取信號旗"
+
+msgid "IDS_SSE_CONDITIONS_IS_SLOT_RECEIVED_HEADER"
+msgstr "獲取空位"
 
 msgid "IDS_SSE_CONDITIONS_KILL_SHIP_BY_ALL_MISSILES"
 msgstr "艦載飛彈"
@@ -155395,6 +156442,9 @@ msgstr "在 %(level)s%(nation)s%(shipClass)s上造成 1 次進水"
 
 msgid "IDS_SSE_CONDITIONS_SHIP_START_FLOOD_SHORT"
 msgstr "造成進水"
+
+msgid "IDS_SSE_CONDITIONS_SIGNALS_USED_HEADER"
+msgstr "在戰鬥中使用信號旗"
 
 msgid "IDS_SSE_CONDITIONS_SPOT_PLANES_SHORT"
 msgstr "率先發現敵機"
@@ -155809,6 +156859,9 @@ msgstr "對所有玩家開放的戰鬥任務，以及個人戰鬥任務。"
 
 msgid "IDS_SSE_TAG_INFO_REFRESHABLE"
 msgstr "定期更新的戰鬥任務。"
+
+msgid "IDS_SSE_TASKS"
+msgstr "優先任務"
 
 msgid "IDS_SSE_TASK_RESTRICTIONS"
 msgstr "完成條件"
@@ -156269,6 +157322,9 @@ msgstr "選擇戰略行動以開始接收任務"
 msgid "IDS_STRATEGIC_ACTIONS_TASK"
 msgstr "任務"
 
+msgid "IDS_STRATEGIC_ACTIONS_TASKS"
+msgstr "戰略行動"
+
 msgid "IDS_STRATEGIC_ACTIONS_TASK_CURRENT"
 msgstr "當前任務"
 
@@ -156322,9 +157378,6 @@ msgstr "完成所需點數"
 
 msgid "IDS_STRATEGIC_ACTIONS_TERRITORY_TASKS_TOOLTIP_POINTS_SINGLE"
 msgstr "完成條件所需點數"
-
-msgid "IDS_STRATEGIC_ACTIONS_TERRITORY_TASKS_TOOLTIP_TITLE_SECONDARY"
-msgstr "獲得積分"
 
 msgid "IDS_STRATEGIC_ACTIONS_TOOLTIP_TILL_NEXT_REWARD"
 msgstr "距離下個獎勵："
@@ -156562,6 +157615,9 @@ msgstr "此頁面將開放 %(timeLeft)s"
 
 msgid "IDS_SUBST_NTH_RANKED_SEASON_STARTS_IN"
 msgstr "賽季 %(_seasonId)s 開始前的剩餘時間：%(_timeTillStart)s"
+
+msgid "IDS_SUBST_QUESTS_TIMER_TILL_END"
+msgstr "距離活動結束還剩：%(_timeLeft)s"
 
 msgid "IDS_SUBST_RANKED_SEASON_ENDS_IN"
 msgstr "賽季結束前的剩餘時間：%(_timeLeft)s"
@@ -157051,6 +158107,24 @@ msgstr "擊毀艦艇數"
 msgid "IDS_SYS_MSG_BATTLE_STATS_TAKEN_TILL_BATTLE"
 msgstr "戰鬥效益"
 
+msgid "IDS_SYS_MSG_BETTING_CLAIMED"
+msgstr "完成挑戰的獎勵"
+
+msgid "IDS_SYS_MSG_BETTING_COMPLETED"
+msgstr "挑戰已完成"
+
+msgid "IDS_SYS_MSG_BETTING_FAILED"
+msgstr "挑戰條件未達成"
+
+msgid "IDS_SYS_MSG_BETTING_FAILED_DESCRIPTION"
+msgstr "完成挑戰的嘗試次數已用盡"
+
+msgid "IDS_SYS_MSG_BETTING_SKIPPED"
+msgstr "完成挑戰的嘗試已結束"
+
+msgid "IDS_SYS_MSG_BETTING_SKIPPED_DESCRIPTION"
+msgstr "挑戰進度已重置"
+
 msgid "IDS_SYS_MSG_BET_CANCELED"
 msgstr "已取消出價"
 
@@ -157071,6 +158145,9 @@ msgstr "購買"
 
 msgid "IDS_SYS_MSG_BOUGHT_BARRACKS_SPACE"
 msgstr "已購買預備隊位置"
+
+msgid "IDS_SYS_MSG_BOUGHT_BETTING"
+msgstr "挑戰已購買"
 
 msgid "IDS_SYS_MSG_BOUGHT_BP_POINTS"
 msgstr "已購買戰鬥通行證點數"
@@ -157117,6 +158194,9 @@ msgstr "已購買精英指揮官經驗"
 msgid "IDS_SYS_MSG_BOUGHT_ELITE_CREW_BOOK"
 msgstr "已購買精英指揮官教材"
 
+msgid "IDS_SYS_MSG_BOUGHT_EMOJI_PACK"
+msgstr "已購買表情包"
+
 msgid "IDS_SYS_MSG_BOUGHT_ENSIGN"
 msgstr "已購買旗幟"
 
@@ -157130,7 +158210,7 @@ msgid "IDS_SYS_MSG_BOUGHT_EVENTUM_2"
 msgstr "已購買新年證書"
 
 msgid "IDS_SYS_MSG_BOUGHT_EVENTUM_3"
-msgstr "已購買賽博代幣"
+msgstr "已購買歐洲代幣"
 
 msgid "IDS_SYS_MSG_BOUGHT_EVENTUM_4"
 msgstr "已購買古羅斯代幣"
@@ -157394,7 +158474,7 @@ msgid "IDS_SYS_MSG_DENUNCIATIONS_ACCEPTED"
 msgstr "回報已傳送！"
 
 msgid "IDS_SYS_MSG_DIGEST_SCREEN"
-msgstr "歡迎回來！"
+msgstr "摘要"
 
 msgid "IDS_SYS_MSG_DISMISSED_DIVISION"
 msgstr "分艦隊已解散"
@@ -157562,12 +158642,6 @@ msgstr "「盧科莫里保衛戰」活動等級已提升"
 msgid "IDS_SYS_MSG_META_EVENT_THRESHOLD_REWARD"
 msgstr "「盧科莫里保衛戰」活動獎勵"
 
-msgid "IDS_SYS_MSG_NEWBIE_PROGRESSION_REWARDED"
-msgstr "海軍課程等級已提升"
-
-msgid "IDS_SYS_MSG_NEWBIE_QUEST_REWARDED"
-msgstr "已完成海軍課程任務"
-
 msgid "IDS_SYS_MSG_NEW_BATTLEPASS_LEVEL_REACHED"
 msgstr "已解鎖新的戰鬥通行證等級"
 
@@ -157622,6 +158696,18 @@ msgstr "消息"
 msgid "IDS_SYS_MSG_PROMO_SCREEN_NOT_AVAILABLE"
 msgstr "消息不可用"
 
+msgid "IDS_SYS_MSG_QUESTS_PROGRESSION_REWARDED_DEFAULT"
+msgstr "已完成海軍課程關卡"
+
+msgid "IDS_SYS_MSG_QUESTS_PROGRESSION_REWARDED_EVENT"
+msgstr "已推進「%(_title)s」活動等級"
+
+msgid "IDS_SYS_MSG_QUEST_REWARDED_DEFAULT"
+msgstr "海軍課程任務已完成"
+
+msgid "IDS_SYS_MSG_QUEST_REWARDED_EVENT"
+msgstr "已獲得完成戰鬥任務的獎勵"
+
 msgid "IDS_SYS_MSG_RANK_REMAINING_REWARDS"
 msgstr "達到排名等級獎勵"
 
@@ -157639,6 +158725,9 @@ msgstr "已獲得收藏"
 
 msgid "IDS_SYS_MSG_RECEIVED_BARRACKS_SPACE"
 msgstr "已獲得預備隊位置"
+
+msgid "IDS_SYS_MSG_RECEIVED_BETTING"
+msgstr "已獲得挑戰"
 
 msgid "IDS_SYS_MSG_RECEIVED_BP_POINTS"
 msgstr "已獲得戰鬥通行證點數"
@@ -157688,6 +158777,9 @@ msgstr "已獲得精英指揮官經驗"
 msgid "IDS_SYS_MSG_RECEIVED_ELITE_CREW_BOOK"
 msgstr "已獲得精英指揮官教材"
 
+msgid "IDS_SYS_MSG_RECEIVED_EMOJI_PACK"
+msgstr "已獲得表情包"
+
 msgid "IDS_SYS_MSG_RECEIVED_ENSIGN"
 msgstr "已獲得旗幟"
 
@@ -157701,7 +158793,7 @@ msgid "IDS_SYS_MSG_RECEIVED_EVENTUM_2"
 msgstr "已獲得新年證書"
 
 msgid "IDS_SYS_MSG_RECEIVED_EVENTUM_3"
-msgstr "已獲得賽博代幣"
+msgstr "已獲得歐洲代幣"
 
 msgid "IDS_SYS_MSG_RECEIVED_EVENTUM_4"
 msgstr "已獲得古羅斯代幣"
@@ -157996,6 +159088,9 @@ msgstr "已領取貨艙獎勵"
 msgid "IDS_SYS_MSG_SOLD"
 msgstr "出售"
 
+msgid "IDS_SYS_MSG_SOLD_BETTING"
+msgstr "挑戰已出售"
+
 msgid "IDS_SYS_MSG_SOLD_CAMOBOOST"
 msgstr "已出售經濟加成"
 
@@ -158125,6 +159220,12 @@ msgstr "「最終兵器：隔離」活動等級已提升"
 msgid "IDS_SYS_MSG_WAFFENTRAGER_THRESHOLD_REWARDS"
 msgstr "「最終兵器：隔離」活動獎勵"
 
+msgid "IDS_SYS_MSG_WEB_BROWSER_ERROR_COMMON_DESCRIPTION"
+msgstr "發生錯誤。請稍後重試。"
+
+msgid "IDS_SYS_MSG_WEB_BROWSER_ERROR_COMMON_HEADER"
+msgstr "錯誤"
+
 msgid "IDS_SYS_MSG_WRITTEN_OFF"
 msgstr "庫存已移除"
 
@@ -158182,6 +159283,9 @@ msgstr "精英指揮官經驗已移除"
 msgid "IDS_SYS_MSG_WRITTEN_OFF_ELITE_CREW_BOOK"
 msgstr "精英指揮官教材已移除"
 
+msgid "IDS_SYS_MSG_WRITTEN_OFF_EMOJI_PACK"
+msgstr "表情包已移除"
+
 msgid "IDS_SYS_MSG_WRITTEN_OFF_ENSIGN"
 msgstr "旗幟已移除"
 
@@ -158195,7 +159299,7 @@ msgid "IDS_SYS_MSG_WRITTEN_OFF_EVENTUM_2"
 msgstr "新年證書已扣除"
 
 msgid "IDS_SYS_MSG_WRITTEN_OFF_EVENTUM_3"
-msgstr "賽博代幣已移除"
+msgstr "歐洲代幣已扣除"
 
 msgid "IDS_SYS_MSG_WRITTEN_OFF_EVENTUM_4"
 msgstr "古羅斯代幣已扣除"
@@ -158457,6 +159561,9 @@ msgstr "被水雷命中的次數與受到的傷害"
 
 msgid "IDS_TAKEN_OTHER_HINT"
 msgstr "受到火災、進水與衝撞造成的傷害"
+
+msgid "IDS_TAKEN_PATROL_AIRSUP_HINT"
+msgstr "受到的哨戒中隊傷害"
 
 msgid "IDS_TAKEN_ROCKETS_HINT"
 msgstr "被火箭命中的次數與受到的傷害"
@@ -158761,6 +159868,12 @@ msgstr ""
 "<p>每場戰鬥僅可啟動一次：需使用主砲、中口徑炮或副砲對敵艦取得 200 次命中。</p><p class=\"p_spacing\"> "
 "</p><p>三種武器的命中次數將合併計算。</p>"
 
+msgid "IDS_TALENT_PWW010_DAMAGE_27"
+msgstr "連射大師"
+
+msgid "IDS_TALENT_PWW010_DAMAGE_27_DESCRIPTION"
+msgstr "艦艇具備連發射擊能力且承受 2,000,000 點潛在傷害時觸發，單場戰鬥中可觸發 1 次。"
+
 msgid "IDS_TALENT_PWW010_RIBBONS_11"
 msgstr "魚雷武器專家"
 
@@ -158772,6 +159885,24 @@ msgstr "防空炮專家"
 
 msgid "IDS_TALENT_PWW010_RIBBONS_16_DESCRIPTION"
 msgstr "在擊落 20 架敵方飛機後啟動，每場戰鬥可啟動一次。"
+
+msgid "IDS_TALENT_PWW013_DAMAGE_23"
+msgstr "戰鬥狂熱"
+
+msgid "IDS_TALENT_PWW013_DAMAGE_23_DESCRIPTION"
+msgstr "每使用主炮造成 85,000 血量傷害時觸發 1 次，單場戰鬥中可觸發 2 次。"
+
+msgid "IDS_TALENT_PWW013_RIBBONS_10"
+msgstr "戰鬥戰利品"
+
+msgid "IDS_TALENT_PWW013_RIBBONS_10_DESCRIPTION"
+msgstr "獲得 3 枚擊毀或協助擊毀勛帶時觸發，單場戰鬥中可觸發 1 次。"
+
+msgid "IDS_TALENT_PWW013_RIBBONS_26"
+msgstr "突襲專家"
+
+msgid "IDS_TALENT_PWW013_RIBBONS_26_DESCRIPTION"
+msgstr "艦艇具備部署高爆炸彈空襲能力，且獲得 12 枚「造成火災」勛帶時觸發，單場戰鬥中可觸發 1 次。"
 
 msgid "IDS_TALENT_PXW172_DAMAGE_8_20_21"
 msgstr "精力充沛"
@@ -158941,8 +160072,17 @@ msgstr "選擇適合的戰鬥類型"
 msgid "IDS_TASK_UNSUITABLE_BATTLE_AND_SHIP"
 msgstr "選擇適合的戰鬥類型及艦艇"
 
+msgid "IDS_TASK_UNSUITABLE_BATTLE_AND_SHIP_IN_BATTLE"
+msgstr "無法使用所選艦艇在此戰鬥類型中完成"
+
+msgid "IDS_TASK_UNSUITABLE_BATTLE_IN_BATTLE"
+msgstr "無法在此戰鬥類型中完成"
+
 msgid "IDS_TASK_UNSUITABLE_SHIP"
 msgstr "選擇合適的艦艇"
+
+msgid "IDS_TASK_UNSUITABLE_SHIP_IN_BATTLE"
+msgstr "無法使用所選艦艇完成"
 
 msgid "IDS_TASK_UPPER"
 msgstr "任務"
@@ -158990,7 +160130,7 @@ msgid "IDS_TEAM_STRUCTURE"
 msgstr "隊伍成員"
 
 msgid "IDS_TEAM_TASKS"
-msgstr "任務"
+msgstr "戰鬥特點"
 
 msgid "IDS_TELEGRAPH_ANGLE_0"
 msgstr "0"
@@ -160640,7 +161780,7 @@ msgid "IDS_TITLE_PCM086_AUTONOMY_MOD_II"
 msgstr "下潛能力修改型 2"
 
 msgid "IDS_TITLE_PCM087_AIRSUPPORT_MOD_I"
-msgstr "中隊維護系統"
+msgstr "航空編隊維護系統"
 
 msgid "IDS_TITLE_PCM088_AIRSUPPORT_MOD_II"
 msgstr "反潛飛機修改型 2"
@@ -160883,20 +162023,23 @@ msgstr "新增艦艇以進行比較"
 msgid "IDS_TOOLTIP_AIR_DEFENSE"
 msgstr "此參數反映艦艇對抗空中攻擊的防禦效果"
 
-msgid "IDS_TOOLTIP_AIR_SUPPORT_SQUADRONS_DEPTHCHARGE"
+msgid "IDS_TOOLTIP_AIR_SUPPORT_SQUADRONS_DAMAGE_DEPTHCHARGE"
+msgstr "中隊"
+
+msgid "IDS_TOOLTIP_AIR_SUPPORT_SQUADRONS_DAMAGE_HE"
 msgstr "中隊"
 
 msgid "IDS_TOOLTIP_AIR_SUPPORT_SQUADRONS_FIGHTER"
 msgstr "支援中隊"
 
-msgid "IDS_TOOLTIP_AIR_SUPPORT_SQUADRONS_HE"
-msgstr "中隊"
+msgid "IDS_TOOLTIP_AIR_SUPPORT_SQUADRONS_PATROL_DIVE_HE"
+msgstr "巡邏中隊"
+
+msgid "IDS_TOOLTIP_AIR_SUPPORT_SQUADRONS_PATROL_FIGHTER_HE"
+msgstr "巡邏中隊"
 
 msgid "IDS_TOOLTIP_AIR_SUPPORT_SQUADRONS_SCOUT"
 msgstr "支援中隊"
-
-msgid "IDS_TOOLTIP_AIR_SUPPORT_SQUADRONS_SEAMINE"
-msgstr "中隊"
 
 msgid "IDS_TOOLTIP_AIR_SUPPORT_SQUADRONS_SMOKE"
 msgstr "支援中隊"
@@ -160965,7 +162108,7 @@ msgid "IDS_TOOLTIP_AVA_EVENT_DUE_DATES"
 msgstr "競賽時間：%(_formattedAvaStartTime)s - %(_formattedAvaFinishTime)s"
 
 msgid "IDS_TOOLTIP_AVIATION"
-msgstr "此參數反映艦艇航空大隊的規模"
+msgstr "反映此艦艇航空編隊規模的參數"
 
 msgid "IDS_TOOLTIP_AXIS_LASER_MAX_DIST"
 msgstr "雷射最大作用範圍"
@@ -161137,6 +162280,12 @@ msgstr "此參數反映艦艇對抗潛艦的能力。"
 
 msgid "IDS_TOOLTIP_DEPTH_CHARGE_BLOW_TIME"
 msgstr "深水炸彈自動引爆的時間"
+
+msgid "IDS_TOOLTIP_DEPTH_CHARGE_BURN_PROB"
+msgstr "命中時造成火災的機率。"
+
+msgid "IDS_TOOLTIP_DEPTH_CHARGE_FLOOD_PROB"
+msgstr "命中時造成進水的機率。"
 
 msgid "IDS_TOOLTIP_DEPTH_CHARGE_MAX_BOMB_DAMAGE"
 msgstr "最高深水炸彈傷害。"
@@ -161336,7 +162485,7 @@ msgid "IDS_TOOLTIP_PROFILE"
 msgstr "您自加入遊戲以來所有戰鬥結果和成就的總結。"
 
 msgid "IDS_TOOLTIP_PTZDAMAGEPROB"
-msgstr "該艦的魚雷防護會降低魚雷擊中時所受到的傷害"
+msgstr "魚雷防護位於艦艇中部。擊中受保護區域時，魚雷造成的傷害和引發進水的風險均被降低。"
 
 msgid "IDS_TOOLTIP_PTZFLOODPROB"
 msgstr "該艦的魚雷防護會降低魚雷擊中時所受到的傷害"
@@ -163149,8 +164298,8 @@ msgstr "每天最多可賺取 3 個每日貨櫃。"
 msgid "IDS_UNLOCKS_7"
 msgstr "在軍械庫購買新物品。"
 
-msgid "IDS_UNLOCKS_9"
-msgstr "完成戰鬥任務，獲取珍貴獎勵。"
+msgid "IDS_UNLOCKS_908"
+msgstr "完成戰鬥任務，獲得珍貴的獎勵。"
 
 msgid "IDS_UNLOCKS_DESCRIPTION_11"
 msgstr ""
@@ -163271,10 +164420,10 @@ msgstr ""
 "class=\"p_spacing\"> </p><p>在軍械庫中，您也可以購買金幣、加值帳號天數，以及更多物品。</p><p "
 "class=\"p_spacing\"> </p><p>點選<b>軍械庫</b>標籤即可進入軍械庫。</p>"
 
-msgid "IDS_UNLOCKS_DESCRIPTION_9"
+msgid "IDS_UNLOCKS_DESCRIPTION_908"
 msgstr ""
-"<p>完成戰鬥任務即可獲取珍貴獎勵。</p><p class=\"p_spacing\"> "
-"</p><p>請前往「活動」分頁中的「戰鬥任務」畫面查看可用任務列表。</p>"
+"<p>完成戰鬥任務並獲得珍貴獎勵。</p><p class=\"p_spacing\"> "
+"</p><p>要查看可用任務列表，請前往「活動」分頁，然後前往「戰鬥任務」畫面。</p>"
 
 msgid "IDS_UNLOCKS_LEVEL_UP_11"
 msgstr "<body>您現已可使用<br/><h3>艦艇經濟加成</h3></body>"
@@ -163327,7 +164476,7 @@ msgstr "<body>您現在可以開啟<br/><h3>貨櫃</h3></body>"
 msgid "IDS_UNLOCKS_LEVEL_UP_7"
 msgstr "<body>您現在可以進入<br/><h3>軍械庫</h3></body>"
 
-msgid "IDS_UNLOCKS_LEVEL_UP_9"
+msgid "IDS_UNLOCKS_LEVEL_UP_908"
 msgstr "<body>您已解鎖<br/><h3>戰鬥任務</h3></body>"
 
 msgid "IDS_UNLOCKS_TITLE_11"
@@ -163381,7 +164530,7 @@ msgstr "貨櫃"
 msgid "IDS_UNLOCKS_TITLE_7"
 msgstr "軍械庫"
 
-msgid "IDS_UNLOCKS_TITLE_9"
+msgid "IDS_UNLOCKS_TITLE_908"
 msgstr "戰鬥任務"
 
 msgid "IDS_UNLOCK_ADDITIONAL_SKILL_SET_BUTTON_LABEL"
@@ -165131,15 +166280,6 @@ msgstr "前往「戰鬥任務與進度」畫面"
 msgid "IDS_WT_PROGRESS_TOOLTIP_STATUS_WARNING"
 msgstr "出戰所需的啟用金鑰不足"
 
-msgid "IDS_WT_REWARDS_CONTAINER_TOOLTIP_STATUS_CLAIM_REWARDS"
-msgstr "點選「領取獎勵」以獲得獎勵"
-
-msgid "IDS_WT_REWARDS_CONTAINER_TOOLTIP_STATUS_NOT_CLAIMED"
-msgstr "您將有機會從兩種獎勵中選擇一種"
-
-msgid "IDS_WT_REWARDS_CONTAINER_TOOLTIP_TITLE"
-msgstr "選擇獎勵"
-
 msgid "IDS_WT_TAGS_BOTOMANCER_CAN_SUMMON_AUTOMATONS"
 msgstr "可召喚無人艦，其將協助戰鬥併為艦艇提供增益"
 
@@ -165296,9 +166436,6 @@ msgstr "您可以變更您艦艇的配置。"
 msgid "IDS_YOU_MOVED_INTO_SPECTATORS_MODE"
 msgstr "所有友軍艦艇已被摧毀。您已切換至觀察者模式。"
 
-msgid "IDS_YOU_MOVED_INTO_SPECTATORS_MODE_KEY_BATTLE"
-msgstr "您的戰鬥已結束。您已被切換至觀察者模式。"
-
 msgid "IDS_YOU_SENT_TOO_MANY_INVITES"
 msgstr "您送出了過多的邀請。"
 
@@ -165325,6 +166462,9 @@ msgstr "尤里·沃羅比耶夫"
 
 msgid "IDS_YU_CHENG"
 msgstr "Yu Cheng"
+
+msgid "IDS_ZARREN_ANIME"
+msgstr "扎倫"
 
 msgid "IDS_ZERO_CONSUMABLES_INFO"
 msgstr "受指揮官技能或升級品影響，消耗品數量已減少"
@@ -165864,10 +167004,6 @@ msgid "IDS_PL_RANK_STARS"
 msgid_plural "IDS_PL_RANK_STARS"
 msgstr[0] "%s 星"
 
-msgid "IDS_PL_RENT_STATUS_TIME_LEFT"
-msgid_plural "IDS_PL_RENT_STATUS_TIME_LEFT"
-msgstr[0] "租用期結束於：%(_days)d 天"
-
 msgid "IDS_PL_REWARD"
 msgid_plural "IDS_PL_REWARD"
 msgstr[0] "<body>以及再<h3>%(rewardCount)s</h3>個獎勵</body>"
@@ -165912,6 +167048,10 @@ msgid "IDS_PL_SLOTS"
 msgid_plural "IDS_PL_SLOTS"
 msgstr[0] "欄位"
 
+msgid "IDS_PL_SLOTS_QUOTES"
+msgid_plural "IDS_PL_SLOTS_QUOTES"
+msgstr[0] "空位"
+
 msgid "IDS_PL_SQUADRONS"
 msgid_plural "IDS_PL_SQUADRONS"
 msgstr[0] "航空中隊"
@@ -165931,6 +167071,14 @@ msgstr[0] "%(count)s 個榮譽成就"
 msgid "IDS_PL_SSE_CONDITIONS_BATTLE_ACHIEVEMENTS_ANY"
 msgid_plural "IDS_PL_SSE_CONDITIONS_BATTLE_ACHIEVEMENTS_ANY"
 msgstr[0] "獲得 %(count)s 個成就"
+
+msgid "IDS_PL_SSE_CONDITIONS_CAMOBOOST_USED_DEFAULT"
+msgid_plural "IDS_PL_SSE_CONDITIONS_CAMOBOOST_USED_DEFAULT"
+msgstr[0] "在戰鬥中使用 %(count)s 個任意經濟加成"
+
+msgid "IDS_PL_SSE_CONDITIONS_CAMOBOOST_USED_RARITIES"
+msgid_plural "IDS_PL_SSE_CONDITIONS_CAMOBOOST_USED_RARITIES"
+msgstr[0] "在戰鬥中使用 %(count)s 個 %(rarities)s 經濟加成"
 
 msgid "IDS_PL_SSE_CONDITIONS_COMPLETE_CHAIN"
 msgid_plural "IDS_PL_SSE_CONDITIONS_COMPLETE_CHAIN"
@@ -165964,9 +167112,105 @@ msgid "IDS_PL_SSE_CONDITIONS_IS_CAMPAIGN_TASK_COMPLETED"
 msgid_plural "IDS_PL_SSE_CONDITIONS_IS_CAMPAIGN_TASK_COMPLETED"
 msgstr[0] "完成任意戰役中的 %(count)s 個工作"
 
-msgid "IDS_PL_SSE_CONDITIONS_IS_LOOTBOX_OPEN"
-msgid_plural "IDS_PL_SSE_CONDITIONS_IS_LOOTBOX_OPEN"
+msgid "IDS_PL_SSE_CONDITIONS_IS_CREW_RECEIVED_CONCRETE_MULTI"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_CREW_RECEIVED_CONCRETE_MULTI"
+msgstr[0] "獲得清單中任意 %(count)s 名指揮官"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_CREW_RECEIVED_CONCRETE_SINGLE"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_CREW_RECEIVED_CONCRETE_SINGLE"
+msgstr[0] "獲得 %(count)s 名指揮官："
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_CREW_RECEIVED_DEFAULT"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_CREW_RECEIVED_DEFAULT"
+msgstr[0] "獲得 %(count)s 名任意指揮官"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_CREW_RECEIVED_RARITIES"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_CREW_RECEIVED_RARITIES"
+msgstr[0] "獲得 %(count)s 名 %(rarities)s 指揮官"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_DECAL_RECEIVED_DEFAULT"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_DECAL_RECEIVED_DEFAULT"
+msgstr[0] "獲得 %(count)s 個貼花"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_DECAL_RECEIVED_RARITIES"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_DECAL_RECEIVED_RARITIES"
+msgstr[0] "獲得 %(count)s 個 %(rarities)s 貼花"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_ECOBOOST_RECEIVED_DEFAULT"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_ECOBOOST_RECEIVED_DEFAULT"
+msgstr[0] "獲得 %(count)s 個任意經濟加成"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_ECOBOOST_RECEIVED_RARITIES"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_ECOBOOST_RECEIVED_RARITIES"
+msgstr[0] "獲得 %(count)s 個 %(rarities)s 經濟加成"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_LOOTBOX_OPEN_CONCRETE_MULTI"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_LOOTBOX_OPEN_CONCRETE_MULTI"
+msgstr[0] "開啟清單中的 %(count)s 個貨櫃"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_LOOTBOX_OPEN_CONCRETE_SINGLE"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_LOOTBOX_OPEN_CONCRETE_SINGLE"
 msgstr[0] "開啟 %(count)s 個貨櫃"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_LOOTBOX_OPEN_DEFAULT"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_LOOTBOX_OPEN_DEFAULT"
+msgstr[0] "開啟任意 %(count)s 個貨櫃"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_LOOTBOX_OPEN_PREMIUM"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_LOOTBOX_OPEN_PREMIUM"
+msgstr[0] "開啟 %(count)s 個加值貨櫃"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_MODERNIZATION_RECEIVED_DEFAULT"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_MODERNIZATION_RECEIVED_DEFAULT"
+msgstr[0] "獲得 %(count)s 個任意升級品"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_MODERNIZATION_RECEIVED_RARITIES"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_MODERNIZATION_RECEIVED_RARITIES"
+msgstr[0] "獲得 %(count)s 個 %(rarities)s 升級品"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_PERMOFLAGE_RECEIVED_DEFAULT"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_PERMOFLAGE_RECEIVED_DEFAULT"
+msgstr[0] "獲得 %(count)s 個任意永久迷彩"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_PERMOFLAGE_RECEIVED_RARITIES"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_PERMOFLAGE_RECEIVED_RARITIES"
+msgstr[0] "獲得 %(count)s 個 %(rarities)s 永久迷彩"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_SHIP_EXPLORED_CONCRETE_MULTI"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_SHIP_EXPLORED_CONCRETE_MULTI"
+msgstr[0] "研發清單中的 %(count)s 艘艦艇"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_SHIP_EXPLORED_DEFAULT"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_SHIP_EXPLORED_DEFAULT"
+msgstr[0] "研發 %(count)s 艘艦艇"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_SHIP_EXPLORED_FILTERED"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_SHIP_EXPLORED_FILTERED"
+msgstr[0] "研發 %(count)s 艘 %(nation)s%(level)s%(shipClass)s"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_SHIP_RECEIVED_CONCRETE_MULTI"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_SHIP_RECEIVED_CONCRETE_MULTI"
+msgstr[0] "獲得清單中的 %(count)s 艘任意艦艇"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_SHIP_RECEIVED_DEFAULT"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_SHIP_RECEIVED_DEFAULT"
+msgstr[0] "獲得 %(count)s 艘特殊或加值艦艇"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_SHIP_RECEIVED_FILTERED"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_SHIP_RECEIVED_FILTERED"
+msgstr[0] "獲得 %(count)s 艘特殊或加值 %(nation)s%(level)s%(shipClass)s"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_SIGNALS_RECEIVED_DEFAULT"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_SIGNALS_RECEIVED_DEFAULT"
+msgstr[0] "獲得 %(count)s 個任意信號旗"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_SIGNALS_RECEIVED_RARITIES"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_SIGNALS_RECEIVED_RARITIES"
+msgstr[0] "獲得 %(count)s 個 %(rarities)s 信號旗"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_SLOT_RECEIVED"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_SLOT_RECEIVED"
+msgstr[0] "獲得 %(count)s 個空位"
 
 msgid "IDS_PL_SSE_CONDITIONS_IS_TASK_COMPLETED"
 msgid_plural "IDS_PL_SSE_CONDITIONS_IS_TASK_COMPLETED"
@@ -165987,6 +167231,14 @@ msgstr[0] "配件"
 msgid "IDS_PL_SSE_CONDITIONS_PVE_SECONDARY_TASKS"
 msgid_plural "IDS_PL_SSE_CONDITIONS_PVE_SECONDARY_TASKS"
 msgstr[0] "完成 %(count)s 個次要工作"
+
+msgid "IDS_PL_SSE_CONDITIONS_SIGNALS_USED_DEFAULT"
+msgid_plural "IDS_PL_SSE_CONDITIONS_SIGNALS_USED_DEFAULT"
+msgstr[0] "在戰鬥中使用 %(count)s 個任意信號旗"
+
+msgid "IDS_PL_SSE_CONDITIONS_SIGNALS_USED_RARITIES"
+msgid_plural "IDS_PL_SSE_CONDITIONS_SIGNALS_USED_RARITIES"
+msgstr[0] "在戰鬥中使用 %(count)s 個 %(rarities)s 信號旗"
 
 msgid "IDS_PL_SSE_CONDITIONS_SPOT_PLANES"
 msgid_plural "IDS_PL_SSE_CONDITIONS_SPOT_PLANES"
@@ -166019,6 +167271,66 @@ msgstr[0] "在 %(count)s 場戰鬥中，經驗獲取量排名第 1"
 msgid "IDS_PL_SSE_CONDITIONS_WIN_IN_BATTLES"
 msgid_plural "IDS_PL_SSE_CONDITIONS_WIN_IN_BATTLES"
 msgstr[0] "贏得 %(count)s 場戰鬥"
+
+msgid "IDS_PL_SSE_RARITY_COMMON_ACC_FEM_INANIM"
+msgid_plural "IDS_PL_SSE_RARITY_COMMON_ACC_FEM_INANIM"
+msgstr[0] "普通"
+
+msgid "IDS_PL_SSE_RARITY_COMMON_ACC_MAS_ANIM"
+msgid_plural "IDS_PL_SSE_RARITY_COMMON_ACC_MAS_ANIM"
+msgstr[0] "普通"
+
+msgid "IDS_PL_SSE_RARITY_COMMON_ACC_MAS_INANIM"
+msgid_plural "IDS_PL_SSE_RARITY_COMMON_ACC_MAS_INANIM"
+msgstr[0] "普通"
+
+msgid "IDS_PL_SSE_RARITY_ELITE_ACC_FEM_INANIM"
+msgid_plural "IDS_PL_SSE_RARITY_ELITE_ACC_FEM_INANIM"
+msgstr[0] "菁英"
+
+msgid "IDS_PL_SSE_RARITY_ELITE_ACC_MAS_ANIM"
+msgid_plural "IDS_PL_SSE_RARITY_ELITE_ACC_MAS_ANIM"
+msgstr[0] "菁英"
+
+msgid "IDS_PL_SSE_RARITY_ELITE_ACC_MAS_INANIM"
+msgid_plural "IDS_PL_SSE_RARITY_ELITE_ACC_MAS_INANIM"
+msgstr[0] "菁英"
+
+msgid "IDS_PL_SSE_RARITY_LEGENDARY_ACC_FEM_INANIM"
+msgid_plural "IDS_PL_SSE_RARITY_LEGENDARY_ACC_FEM_INANIM"
+msgstr[0] "傳奇"
+
+msgid "IDS_PL_SSE_RARITY_LEGENDARY_ACC_MAS_ANIM"
+msgid_plural "IDS_PL_SSE_RARITY_LEGENDARY_ACC_MAS_ANIM"
+msgstr[0] "傳奇"
+
+msgid "IDS_PL_SSE_RARITY_LEGENDARY_ACC_MAS_INANIM"
+msgid_plural "IDS_PL_SSE_RARITY_LEGENDARY_ACC_MAS_INANIM"
+msgstr[0] "傳奇"
+
+msgid "IDS_PL_SSE_RARITY_RARE_ACC_FEM_INANIM"
+msgid_plural "IDS_PL_SSE_RARITY_RARE_ACC_FEM_INANIM"
+msgstr[0] "稀有"
+
+msgid "IDS_PL_SSE_RARITY_RARE_ACC_MAS_ANIM"
+msgid_plural "IDS_PL_SSE_RARITY_RARE_ACC_MAS_ANIM"
+msgstr[0] "稀有"
+
+msgid "IDS_PL_SSE_RARITY_RARE_ACC_MAS_INANIM"
+msgid_plural "IDS_PL_SSE_RARITY_RARE_ACC_MAS_INANIM"
+msgstr[0] "稀有"
+
+msgid "IDS_PL_SSE_RARITY_UNCOMMON_ACC_FEM_INANIM"
+msgid_plural "IDS_PL_SSE_RARITY_UNCOMMON_ACC_FEM_INANIM"
+msgstr[0] "特殊"
+
+msgid "IDS_PL_SSE_RARITY_UNCOMMON_ACC_MAS_ANIM"
+msgid_plural "IDS_PL_SSE_RARITY_UNCOMMON_ACC_MAS_ANIM"
+msgstr[0] "特殊"
+
+msgid "IDS_PL_SSE_RARITY_UNCOMMON_ACC_MAS_INANIM"
+msgid_plural "IDS_PL_SSE_RARITY_UNCOMMON_ACC_MAS_INANIM"
+msgstr[0] "特殊"
 
 msgid "IDS_PL_SUBMARINE_CLASS"
 msgid_plural "IDS_PL_SUBMARINE_CLASS"
